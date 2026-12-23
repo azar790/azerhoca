@@ -42,7 +42,7 @@ const additions = {
     ['free','Qantellə goblet squat','Qantel','Bir qanteli sinəyə yaxın tut, ayaqlarını rahat enə qoy.','Dizləri ayaq barmaqları istiqamətində bükərək otur.','Ayaqların bütün səthi ilə döşəməni itələyib qalx.'],
     ['free','Qantellə Rumın dartması','Qantel','Qantelləri budun önündə tut, dizləri az bük.','Ombanı arxaya apar, qantelləri ayaqlara yaxın endir.','Kürəyi neytral saxlayaraq ombanı irəli gətir və qalx.'],
     ['free','Qantellə geriyə addım','Qantel','Qantelləri yanlarında tut və bir ayaqla arxaya addımla.','Ön ayağı yerə möhkəm basıb hər iki dizi bük.','Ön ayaqla itələyərək qalx. Hər iki tərəfdə təkrarla.'],
-    ['free','Qantellə baldır qaldırma','Qantel və sabit dayaq','Bir əlinlə dayağa söykən, qanteli digər əlinlə tut.','Dabanlarını qaldır, ayaq biləklərini düz saxla.','Dabanları yavaş endir.'],
+    ['free','Qantellə baldır qaldırma','İki qantel','Hər əlinlə bir qantel tut. Ayaqlarını omba enində və paralel saxla.','Dabanlarını qaldır, ayaq biləklərini düz saxla.','Dabanları yavaş endir.'],
   ],
 };
 

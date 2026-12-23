@@ -5,7 +5,7 @@ const groups = [
   ]},
   {id:'qol-qabagi',name:'Qol qabağı',zone:'biceps',moves:[
     ['Qantellə qol bükmə','Qantel','curl','Dirsəklərini gövdənə yaxın saxla.','Ovuc içləri qabağa baxsın, qantelləri qaldır.','Gövdəni yelləmədən yavaşca endir.'],
-    ['Kabeldə qol bükmə','Aşağı tros və düz tutacaq','cableCurl','Trosu ən aşağı mövqeyə qoy və tutacağı altdan tut.','Dirsəkləri yanlarında saxlayıb tutacağı qaldır.','Biləkləri düz saxla və tutacağı yavaş endir.']
+    ['Kabeldə qol bükmə','Aşağı tros və düz tutacaq','cableCurl','Trosu ən aşağı mövqeyə qoy. Düz çubuğu iki əllə, ovuclar yuxarı baxacaq şəkildə tut.','Dirsəkləri yanlarında saxlayıb tutacağı qaldır.','Biləkləri düz saxla və tutacağı yavaş endir.']
   ]},
   {id:'qol-arxasi',name:'Qol arxası',zone:'triceps',moves:[
     ['Trosu aşağı itələmə','Yuxarı tros və kəndir','pushdown','Dirsəkləri gövdənə yaxın, çiyinləri rahat saxla.','Kəndiri aşağı itələyib qolları düzəlt.','Dirsəkləri yerindən oynatmadan yavaşca geri qayıt.'],

@@ -57,7 +57,7 @@ const entries = {
   'ayaq-2': [[quads,glutes], 'Qanteli sinənin yanında iki əllə möhkəm tut. Dizlər ayaq barmaqlarının istiqamətində getsin.'],
   'ayaq-3': [[hamstrings,glutes], 'Qantelləri düz biləklərlə tut. Ombanı arxaya aparanda qantellər ayaqlara yaxın qalsın.'],
   'ayaq-4': [[quads,glutes], feet],
-  'ayaq-5': [['Baldır əzələləri'], 'Dayaqdan yüngül tutun. Dabanları qaldıranda ayaq biləklərini çölə çevirmə.'],
+  'ayaq-5': [['Baldır əzələləri'], 'Qantelləri rahat tutuşla yanlarında saxla. Dabanları birlikdə qaldır, ayaq biləklərini çölə çevirmə.'],
 };
 
 export function formDetails(id) {

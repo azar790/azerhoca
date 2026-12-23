@@ -4,6 +4,7 @@ import {catalog} from './catalog.js';
 import {anatomy} from './legacy.js';
 import {formDetails} from './form.js';
 import videos from './videos.json';
+import youtube from './youtube.json';
 import demonstrations from './demonstrations.json';
 import photoSources from './photo-sources.json';
 import './style.css';
@@ -43,12 +44,27 @@ function useSaved(key, initial) {
 function Illustration({html, className = ''}) {
   return <div className={className} aria-hidden="true" dangerouslySetInnerHTML={{__html:html}}/>;
 }
+function YouTubeDemo({id, name, poster}) {
+  const [playing,setPlaying] = useState(false);
+  return <section className="mt-4">
+    <h3 className="mb-2 font-extrabold">Real insanla icra</h3>
+    {playing
+      ? <iframe className="youtube-frame" title={name + ' — YouTube'} src={'https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&playsinline=1'} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen/>
+      : <button type="button" className="youtube-poster" onClick={() => setPlaying(true)} aria-label={name + ' — videonu oynat'}>
+        <img src={poster} alt=""/>
+        <span className="youtube-play" aria-hidden="true">▶</span>
+      </button>}
+    <a className="detail-link" href={'https://www.youtube.com/watch?v='+id} target="_blank" rel="noreferrer">YouTube-da aç <Icon name="arrow" size={16}/></a>
+  </section>;
+}
+
 function ExerciseModal({move, selected, onToggle, onClose}) {
   const panel = useRef(null);
   const video = useRef(null);
   const [speed,setSpeed] = useState(1);
   const demo = videos[move.id];
   const external = demonstrations[move.id];
+  const youtubeId = youtube[move.id];
   const poster = exercisePhoto(move.id);
   const {muscles, position} = formDetails(move.id);
   function changeSpeed(next) {
@@ -80,7 +96,11 @@ function ExerciseModal({move, selected, onToggle, onClose}) {
             {' · '}<a className="underline" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>
           </div>
         </div>
-      </section> : <section className="mt-4">
+      </section> : youtubeId ? <>
+        <YouTubeDemo id={youtubeId} name={move.name} poster={poster}/>
+        {external && <a className="block text-sm text-muted underline" href={external.url} target="_blank" rel="noreferrer">Animasiya · {external.source}</a>}
+        {photoSources[move.id] && <a className="mt-2 block text-xs text-muted underline" href={photoSources[move.id]} target="_blank" rel="noreferrer">Foto · Free Exercise DB</a>}
+      </> : <section className="mt-4">
         <img src={poster} alt={move.name + ' — icra görünüşü'} className="form-photo"/>
         {external
           ? <a className="detail-link" href={external.url} target="_blank" rel="noreferrer">Hərəkətli nümayişə bax · {external.source} <Icon name="arrow" size={16}/></a>
@@ -108,7 +128,7 @@ function exercisePhoto(id) {
 }
 
 function ExerciseCard({move, selected, open, toggle}) {
-  const mediaLabel = videos[move.id] ? 'Video' : demonstrations[move.id] ? 'Nümayiş' : '';
+  const mediaLabel = videos[move.id] || youtube[move.id] ? 'Video' : demonstrations[move.id] ? 'Nümayiş' : '';
   return <article className="exercise-card">
     <div className="flex items-start gap-3">
       <button type="button" className="exercise-photo" onClick={open} aria-label={move.name + ' — şəklə və icraya bax'}>
