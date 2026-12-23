@@ -1,0 +1,50 @@
+{
+  "press": {
+    "url": "https://www.strengthlog.com/machine-chest-press/",
+    "source": "StrengthLog"
+  },
+  "fly": {
+    "url": "https://www.strengthlog.com/pec-deck/",
+    "source": "StrengthLog"
+  },
+  "qol-qabagi-0": {
+    "url": "https://www.strengthlog.com/machine-bicep-curl/",
+    "source": "StrengthLog"
+  },
+  "qol-qabagi-4": {
+    "url": "https://www.strengthlog.com/incline-dumbbell-curl/",
+    "source": "StrengthLog"
+  },
+  "qol-arxasi-4": {
+    "url": "https://www.strengthlog.com/close-grip-bench-press/",
+    "source": "StrengthLog"
+  },
+  "ciyin-3": {
+    "url": "https://www.strengthlog.com/reverse-dumbbell-flyes/",
+    "source": "StrengthLog"
+  },
+  "kurek-3": {
+    "url": "https://www.strengthlog.com/chest-supported-dumbbell-row/",
+    "source": "StrengthLog"
+  },
+  "legExtension": {
+    "url": "https://www.strengthlog.com/leg-extension/",
+    "source": "StrengthLog"
+  },
+  "ayaq-2": {
+    "url": "https://www.strengthlog.com/goblet-squat/",
+    "source": "StrengthLog"
+  },
+  "ayaq-3": {
+    "url": "https://www.strengthlog.com/dumbbell-romanian-deadlift/",
+    "source": "StrengthLog"
+  },
+  "ayaq-4": {
+    "url": "https://www.strengthlog.com/reverse-dumbbell-lunge/",
+    "source": "StrengthLog"
+  },
+  "sine-1": {
+    "url": "https://www.strengthlog.com/standing-cable-chest-fly/",
+    "source": "StrengthLog"
+  }
+}

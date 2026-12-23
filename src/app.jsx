@@ -4,6 +4,8 @@ import {catalog} from './catalog.js';
 import {anatomy} from './legacy.js';
 import {formDetails} from './form.js';
 import videos from './videos.json';
+import demonstrations from './demonstrations.json';
+import photoSources from './photo-sources.json';
 import './style.css';
 
 const types = {all:'Hamısı', machine:'Aparat', free:'Sərbəst çəki'};
@@ -46,6 +48,8 @@ function ExerciseModal({move, selected, onToggle, onClose}) {
   const video = useRef(null);
   const [speed,setSpeed] = useState(1);
   const demo = videos[move.id];
+  const external = demonstrations[move.id];
+  const poster = exercisePhoto(move.id);
   const {muscles, position} = formDetails(move.id);
   function changeSpeed(next) {
     video.current.playbackRate = next;
@@ -66,7 +70,7 @@ function ExerciseModal({move, selected, onToggle, onClose}) {
       <div className="mt-2 flex items-center justify-between gap-3 text-sm text-muted"><span>{move.equipment}</span><span className="dose">3 × 12</span></div>
       {demo ? <section className="mt-4">
         <h3 className="mb-2 font-extrabold">Real insanla icra</h3>
-        <video ref={video} className="demo-video" src={demo.url} controls playsInline loop muted preload="metadata" aria-label={move.name + ' videosu'}/>
+        <video ref={video} className="demo-video" src={demo.url} poster={poster} controls playsInline loop muted preload="metadata" aria-label={move.name + ' videosu'}/>
         <div className="mt-2 flex flex-wrap items-center justify-between gap-2">
           <div className="flex gap-2" role="group" aria-label="Oxutma sürəti">
             {[0.5,1].map(rate => <button key={rate} className="filter" aria-pressed={speed===rate} onClick={() => changeSpeed(rate)}>{rate===0.5?'0,5× Yavaş':'1× Normal'}</button>)}
@@ -76,7 +80,13 @@ function ExerciseModal({move, selected, onToggle, onClose}) {
             {' · '}<a className="underline" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>
           </div>
         </div>
-      </section> : <p className="mt-4 rounded-xl bg-[#f6f5fa] p-3 text-sm text-muted">Bu aparat və ya tutuş variantı üçün nümayiş videosu hələ əlavə edilməyib.</p>}
+      </section> : <section className="mt-4">
+        <img src={poster} alt={move.name + ' — icra görünüşü'} className="form-photo"/>
+        {external
+          ? <a className="detail-link" href={external.url} target="_blank" rel="noreferrer">Hərəkətli nümayişə bax · {external.source} <Icon name="arrow" size={16}/></a>
+          : <p className="mt-2 text-sm text-muted">Bu variant üçün hərəkətli nümayiş hələ əlavə edilməyib.</p>}
+        {photoSources[move.id] && <a className="block text-xs text-muted underline" href={photoSources[move.id]} target="_blank" rel="noreferrer">Foto · Free Exercise DB</a>}
+      </section>}
       <div className="mt-4 grid grid-cols-[74px_1fr] items-center gap-3 rounded-xl bg-[#f2efff] p-3">
         <Illustration className="form-anatomy" html={anatomy(move.zone)}/>
         <div>
@@ -93,15 +103,27 @@ function ExerciseModal({move, selected, onToggle, onClose}) {
   </dialog>;
 }
 
+function exercisePhoto(id) {
+  return '/exercises/' + id + '.webp';
+}
+
 function ExerciseCard({move, selected, open, toggle}) {
+  const mediaLabel = videos[move.id] ? 'Video' : demonstrations[move.id] ? 'Nümayiş' : '';
   return <article className="exercise-card">
-    <div className="flex items-start justify-between gap-3">
-      <span className={'equipment-icon ' + move.type}><Icon name={move.type} size={24}/></span>
-      <div className="flex items-center gap-2">{videos[move.id] && <span className="text-xs font-bold text-muted">▶ Video</span>}<span className="dose">3 × 12</span></div>
+    <div className="flex items-start gap-3">
+      <button type="button" className="exercise-photo" onClick={open} aria-label={move.name + ' — şəklə və icraya bax'}>
+        <img src={exercisePhoto(move.id)} alt="" loading="lazy"/>
+      </button>
+      <div className="min-w-0 pt-0.5">
+        <h3 className="text-lg leading-tight font-extrabold">{move.name}</h3>
+        <p className="mt-1 text-sm text-muted">{move.equipment}</p>
+        <div className="mt-2 flex flex-wrap items-center gap-2">
+          <span className="dose">3 × 12</span>
+          {mediaLabel && <span className="text-xs font-bold text-muted">▶ {mediaLabel}</span>}
+        </div>
+      </div>
     </div>
-    <h3 className="mt-3 text-lg leading-tight font-extrabold">{move.name}</h3>
-    <p className="mt-1 text-sm text-muted">{move.equipment}</p>
-    <div className="mt-auto flex items-center justify-between gap-2 pt-4">
+    <div className="mt-auto flex items-center justify-between gap-2 pt-3">
       <button className="detail-link" onClick={open}>İcraya bax <Icon name="arrow" size={16}/></button>
       <button className="icon-button" aria-label={move.name + (selected?' — plandan çıxar':' — plana əlavə et')} aria-pressed={selected} onClick={toggle}><Icon name={selected?'check':'plus'}/></button>
     </div>
