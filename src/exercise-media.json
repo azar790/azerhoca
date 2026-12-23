@@ -1,0 +1,220 @@
+{
+  "press": {
+    "gif": {
+      "id": "DOoWcnA",
+      "url": "https://static.exercisedb.dev/media/DOoWcnA.gif"
+    }
+  },
+  "sine-0": {
+    "gif": {
+      "id": "o17Jfkt",
+      "url": "https://static.exercisedb.dev/media/o17Jfkt.gif"
+    }
+  },
+  "sine-1": {
+    "gif": {
+      "id": "Pr9Rhf4",
+      "url": "https://static.exercisedb.dev/media/Pr9Rhf4.gif"
+    }
+  },
+  "sine-2": {
+    "gif": {
+      "id": "SpYC0Kp",
+      "url": "https://static.exercisedb.dev/media/SpYC0Kp.gif"
+    }
+  },
+  "sine-4": {
+    "gif": {
+      "id": "EIeI8Vf",
+      "url": "https://static.exercisedb.dev/media/EIeI8Vf.gif"
+    },
+    "recording": {
+      "url": "https://raw.githubusercontent.com/luisaraujoc/free-exercise-db-api/38c5670c3210f69268a0255bdb2cb3edcb596c46/.github/media/barbell-bench-press.gif"
+    }
+  },
+  "curl": {
+    "gif": {
+      "id": "NbVPDMW",
+      "url": "https://static.exercisedb.dev/media/NbVPDMW.gif"
+    }
+  },
+  "qol-qabagi-0": {
+    "gif": {
+      "id": "ye84CTU",
+      "url": "https://static.exercisedb.dev/media/ye84CTU.gif"
+    }
+  },
+  "qol-qabagi-2": {
+    "gif": {
+      "id": "2NpxjC1",
+      "url": "https://static.exercisedb.dev/media/2NpxjC1.gif"
+    }
+  },
+  "qol-qabagi-3": {
+    "gif": {
+      "id": "6TG6x2w",
+      "url": "https://static.exercisedb.dev/media/6TG6x2w.gif"
+    }
+  },
+  "qol-qabagi-4": {
+    "gif": {
+      "id": "ae9UoXQ",
+      "url": "https://static.exercisedb.dev/media/ae9UoXQ.gif"
+    }
+  },
+  "qol-arxasi-0": {
+    "gif": {
+      "id": "BRImeP8",
+      "url": "https://static.exercisedb.dev/media/BRImeP8.gif"
+    }
+  },
+  "kurek-1": {
+    "gif": {
+      "id": "kiJ4Z2K",
+      "url": "https://static.exercisedb.dev/media/kiJ4Z2K.gif"
+    }
+  },
+  "kurek-2": {
+    "gif": {
+      "id": "C0MA9bC",
+      "url": "https://static.exercisedb.dev/media/C0MA9bC.gif"
+    }
+  },
+  "kurek-3": {
+    "gif": {
+      "id": "7vG5o25",
+      "url": "https://static.exercisedb.dev/media/7vG5o25.gif"
+    }
+  },
+  "kurek-4": {
+    "gif": {
+      "id": "eZyBC3j",
+      "url": "https://static.exercisedb.dev/media/eZyBC3j.gif"
+    }
+  },
+  "ayaq-4": {
+    "gif": {
+      "id": "SSsBDwB",
+      "url": "https://static.exercisedb.dev/media/SSsBDwB.gif"
+    }
+  },
+  "fly": {
+    "gif": {
+      "id": "v3xmPAR",
+      "url": "https://static.exercisedb.dev/media/v3xmPAR.gif"
+    }
+  },
+  "overhead": {
+    "gif": {
+      "id": "CggQhII",
+      "url": "https://static.exercisedb.dev/media/CggQhII.gif"
+    }
+  },
+  "qol-qabagi-1": {
+    "gif": {
+      "id": "YTur5nR",
+      "url": "https://static.exercisedb.dev/media/YTur5nR.gif"
+    }
+  },
+  "qol-arxasi-4": {
+    "gif": {
+      "id": "J6Dx1Mu",
+      "url": "https://static.exercisedb.dev/media/J6Dx1Mu.gif"
+    }
+  },
+  "ciyin-1": {
+    "gif": {
+      "id": "wEulIzp",
+      "url": "https://static.exercisedb.dev/media/wEulIzp.gif"
+    }
+  },
+  "ciyin-3": {
+    "gif": {
+      "id": "v1qBec9",
+      "url": "https://static.exercisedb.dev/media/v1qBec9.gif"
+    }
+  },
+  "legExtension": {
+    "gif": {
+      "id": "my33uHU",
+      "url": "https://static.exercisedb.dev/media/my33uHU.gif"
+    }
+  },
+  "legCurl": {
+    "gif": {
+      "id": "Zg3XY7P",
+      "url": "https://static.exercisedb.dev/media/Zg3XY7P.gif"
+    }
+  },
+  "ayaq-2": {
+    "gif": {
+      "id": "yn8yg1r",
+      "url": "https://static.exercisedb.dev/media/yn8yg1r.gif"
+    }
+  },
+  "ayaq-5": {
+    "gif": {
+      "id": "dPmaUaU",
+      "url": "https://static.exercisedb.dev/media/dPmaUaU.gif"
+    }
+  },
+  "kurek-0": {
+    "gif": {
+      "id": "7I6LNUG",
+      "url": "https://static.exercisedb.dev/media/7I6LNUG.gif"
+    }
+  },
+  "qol-arxasi-3": {
+    "gif": {
+      "id": "W6PxUkg",
+      "url": "https://static.exercisedb.dev/media/W6PxUkg.gif"
+    }
+  },
+  "pulldown": {
+    "gif": {
+      "id": "RVwzP10",
+      "url": "https://static.exercisedb.dev/media/RVwzP10.gif"
+    }
+  },
+  "sine-3": {
+    "gif": {
+      "id": "B3Rxp6L",
+      "url": "https://static.exercisedb.dev/media/B3Rxp6L.gif"
+    }
+  },
+  "extension": {
+    "gif": {
+      "id": "kont8Ut",
+      "url": "https://static.exercisedb.dev/media/kont8Ut.gif"
+    }
+  },
+  "ciyin-2": {
+    "gif": {
+      "id": "znQUdHY",
+      "url": "https://static.exercisedb.dev/media/znQUdHY.gif"
+    }
+  },
+  "row": {
+    "gif": {
+      "id": "Tq6gbK6",
+      "url": "https://static.exercisedb.dev/media/Tq6gbK6.gif"
+    }
+  },
+  "ayaq-0": {
+    "gif": {
+      "id": "Qa55kX1",
+      "url": "https://static.exercisedb.dev/media/Qa55kX1.gif"
+    }
+  },
+  "qol-arxasi-2": {
+    "gif": {
+      "id": "mpKZGWz",
+      "url": "https://static.exercisedb.dev/media/mpKZGWz.gif"
+    }
+  },
+  "raise": {
+    "recording": {
+      "url": "https://raw.githubusercontent.com/luisaraujoc/free-exercise-db-api/38c5670c3210f69268a0255bdb2cb3edcb596c46/.github/media/dumbbell-lateral-raise.gif"
+    }
+  }
+}

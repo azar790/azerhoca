@@ -3,9 +3,7 @@ import {createRoot} from 'react-dom/client';
 import {catalog} from './catalog.js';
 import {anatomy} from './legacy.js';
 import {formDetails} from './form.js';
-import videos from './videos.json';
-import youtube from './youtube.json';
-import demonstrations from './demonstrations.json';
+import mediaCatalog from './exercise-media.json';
 import photoSources from './photo-sources.json';
 import './style.css';
 
@@ -44,33 +42,52 @@ function useSaved(key, initial) {
 function Illustration({html, className = ''}) {
   return <div className={className} aria-hidden="true" dangerouslySetInnerHTML={{__html:html}}/>;
 }
-function YouTubeDemo({id, name, poster}) {
-  const [playing,setPlaying] = useState(false);
-  return <section className="mt-4">
-    <h3 className="mb-2 font-extrabold">Real insanla icra</h3>
-    {playing
-      ? <iframe className="youtube-frame" title={name + ' — YouTube'} src={'https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&playsinline=1'} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen/>
-      : <button type="button" className="youtube-poster" onClick={() => setPlaying(true)} aria-label={name + ' — videonu oynat'}>
-        <img src={poster} alt=""/>
-        <span className="youtube-play" aria-hidden="true">▶</span>
-      </button>}
-    <a className="detail-link" href={'https://www.youtube.com/watch?v='+id} target="_blank" rel="noreferrer">YouTube-da aç <Icon name="arrow" size={16}/></a>
+function ExerciseMedia({move}) {
+  const media = mediaCatalog[move.id];
+  const [mode,setMode] = useState(media?.video ? 'video' : media?.recording ? 'recording' : 'gif');
+  const [unavailable,setUnavailable] = useState(false);
+  const video = useRef(null);
+  const [speed,setSpeed] = useState(1);
+  const poster = exercisePhoto(move.id);
+  const showVideo = mode === 'video' && media?.video;
+  const source = media?.[mode]?.url;
+  const fromRecordingSource = mode !== 'gif';
+  const formats = [['video','Real video'],['recording','Real çəkiliş · GIF'],['gif','Animasiya · GIF']].filter(([key]) => media?.[key]);
+
+  function selectMode(next) {
+    if (next === mode) return;
+    setMode(next);
+    setUnavailable(false);
+    setSpeed(1);
+  }
+
+  return <section className="mt-4" aria-label="Hərəkətin nümayişi">
+    {formats.length > 1
+      ? <div className="mb-2 flex flex-wrap gap-2" role="group" aria-label="Nümayiş formatı">
+        {formats.map(([key,label]) => <button key={key} className="filter" aria-pressed={mode===key} onClick={() => selectMode(key)}>{label}</button>)}
+      </div>
+      : formats.length === 1 && <h3 className="mb-2 text-sm font-extrabold">{formats[0][1]}</h3>}
+    {source && !unavailable
+      ? showVideo
+        ? <video key={source} ref={video} className="demo-video" src={source} poster={poster} controls playsInline loop muted preload="metadata" onError={() => setUnavailable(true)} aria-label={move.name + ' — real video'}/>
+        : <img src={source} className="form-gif" alt={move.name + ' — GIF animasiya'} onError={() => setUnavailable(true)}/>
+      : <img src={poster} className="form-photo" alt={move.name + ' — icra görünüşü'}/>}
+    {source && <div className="mt-2 flex flex-wrap items-center justify-between gap-2">
+      {showVideo && !unavailable && <div className="flex gap-2" role="group" aria-label="Oxutma sürəti">
+        {[0.5,1].map(rate => <button key={rate} className="filter" aria-pressed={speed===rate} onClick={() => {video.current.playbackRate = rate; setSpeed(rate);}}>{rate===0.5?'0,5× Yavaş':'1× Normal'}</button>)}
+      </div>}
+      <a className="text-xs text-muted underline" href={fromRecordingSource ? 'https://github.com/luisaraujoc/free-exercise-db-api' : 'https://ascendapi.com'} target="_blank" rel="noreferrer">{fromRecordingSource ? 'Free Exercise DB with Videos' : 'ExerciseDB · AscendAPI'}</a>
+    </div>}
+    {unavailable
+      ? <p className="mt-2 text-sm text-muted">Nümayiş yüklənmədi. <a className="underline" href={source} target="_blank" rel="noreferrer">Mənbədə aç</a></p>
+      : !source && <p className="mt-2 text-sm text-muted">Bu variant üçün seçilmiş mənbələrdə uyğun video və ya GIF tapılmayıb.</p>}
+    {(!source || unavailable) && photoSources[move.id] && <a className="mt-2 block text-xs text-muted underline" href={photoSources[move.id]} target="_blank" rel="noreferrer">Foto mənbəyi</a>}
   </section>;
 }
 
 function ExerciseModal({move, selected, onToggle, onClose}) {
   const panel = useRef(null);
-  const video = useRef(null);
-  const [speed,setSpeed] = useState(1);
-  const demo = videos[move.id];
-  const external = demonstrations[move.id];
-  const youtubeId = youtube[move.id];
-  const poster = exercisePhoto(move.id);
   const {muscles, position} = formDetails(move.id);
-  function changeSpeed(next) {
-    video.current.playbackRate = next;
-    setSpeed(next);
-  }
   useEffect(() => {
     const dialog = panel.current;
     dialog.showModal();
@@ -84,29 +101,7 @@ function ExerciseModal({move, selected, onToggle, onClose}) {
       </div>
       <h2 id="exercise-name" className="mt-4 text-3xl font-black tracking-tight">{move.name}</h2>
       <div className="mt-2 flex items-center justify-between gap-3 text-sm text-muted"><span>{move.equipment}</span><span className="dose">3 × 12</span></div>
-      {demo ? <section className="mt-4">
-        <h3 className="mb-2 font-extrabold">Real insanla icra</h3>
-        <video ref={video} className="demo-video" src={demo.url} poster={poster} controls playsInline loop muted preload="metadata" aria-label={move.name + ' videosu'}/>
-        <div className="mt-2 flex flex-wrap items-center justify-between gap-2">
-          <div className="flex gap-2" role="group" aria-label="Oxutma sürəti">
-            {[0.5,1].map(rate => <button key={rate} className="filter" aria-pressed={speed===rate} onClick={() => changeSpeed(rate)}>{rate===0.5?'0,5× Yavaş':'1× Normal'}</button>)}
-          </div>
-          <div className="text-xs text-muted">
-            <a className="underline" href={'https://wger.de/en/exercise/'+demo.exercise+'/view/'} target="_blank" rel="noreferrer">wger · {demo.author}</a>
-            {' · '}<a className="underline" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>
-          </div>
-        </div>
-      </section> : youtubeId ? <>
-        <YouTubeDemo id={youtubeId} name={move.name} poster={poster}/>
-        {external && <a className="block text-sm text-muted underline" href={external.url} target="_blank" rel="noreferrer">Animasiya · {external.source}</a>}
-        {photoSources[move.id] && <a className="mt-2 block text-xs text-muted underline" href={photoSources[move.id]} target="_blank" rel="noreferrer">Foto · Free Exercise DB</a>}
-      </> : <section className="mt-4">
-        <img src={poster} alt={move.name + ' — icra görünüşü'} className="form-photo"/>
-        {external
-          ? <a className="detail-link" href={external.url} target="_blank" rel="noreferrer">Hərəkətli nümayişə bax · {external.source} <Icon name="arrow" size={16}/></a>
-          : <p className="mt-2 text-sm text-muted">Bu variant üçün hərəkətli nümayiş hələ əlavə edilməyib.</p>}
-        {photoSources[move.id] && <a className="block text-xs text-muted underline" href={photoSources[move.id]} target="_blank" rel="noreferrer">Foto · Free Exercise DB</a>}
-      </section>}
+      <ExerciseMedia move={move}/>
       <div className="mt-4 grid grid-cols-[74px_1fr] items-center gap-3 rounded-xl bg-[#f2efff] p-3">
         <Illustration className="form-anatomy" html={anatomy(move.zone)}/>
         <div>
@@ -128,7 +123,8 @@ function exercisePhoto(id) {
 }
 
 function ExerciseCard({move, selected, open, toggle}) {
-  const mediaLabel = videos[move.id] || youtube[move.id] ? 'Video' : demonstrations[move.id] ? 'Nümayiş' : '';
+  const media = mediaCatalog[move.id];
+  const mediaLabel = [media?.video && 'Video', (media?.gif || media?.recording) && 'GIF'].filter(Boolean).join(' · ');
   return <article className="exercise-card">
     <div className="flex items-start gap-3">
       <button type="button" className="exercise-photo" onClick={open} aria-label={move.name + ' — şəklə və icraya bax'}>
@@ -275,7 +271,10 @@ function App() {
           </ol>
         </>}
       </section>}
-      <footer className="mt-8 flex items-start gap-2 border-t border-[#dedce8] py-5 text-sm text-muted"><Icon name="info" size={17}/> Yüngül çəki ilə başla. Ağrı hiss etsən, hərəkəti dayandır.</footer>
+      <footer className="mt-8 border-t border-[#dedce8] py-5 text-sm text-muted">
+        <p className="flex items-start gap-2"><Icon name="info" size={17}/> Yüngül çəki ilə başla. Ağrı hiss etsən, hərəkəti dayandır.</p>
+        <p className="mt-2 text-xs">Bəzi önizləmə fotoları: <a className="underline" href="https://wger.de/" target="_blank" rel="noreferrer">wger · Goulart</a> · <a className="underline" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a></p>
+      </footer>
     </main>
     {active && <ExerciseModal key={active.id} move={active} selected={plan.includes(active.id)} onToggle={togglePlan} onClose={() => setActive(null)}/>}
   </>;
