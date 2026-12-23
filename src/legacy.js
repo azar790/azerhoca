@@ -89,37 +89,5 @@ function diagram(id, step) {
     (pose.cable ? `<circle cx="${gx}" cy="${gy}" r="3" fill="#f3f5eb"/>` : ''), '0 -8 120 108');
 }
 
-const app = document.querySelector('#app');
-function render() {
-  const group = groups.find(item => '#' + item.id === location.hash);
-  if (!group) {
-    app.innerHTML = `<h1>Əzələni seç</h1><div class="grid">${groups.map(item =>
-      `<button class="tile" type="button" data-group="${item.id}">${anatomy(item.zone)}<strong>${item.name}</strong><small>${item.moves.length} hərəkət →</small></button>`
-    ).join('')}</div>`;
-    return;
-  }
-  app.innerHTML = `<button class="back" type="button">← Əzələ qrupları</button><h1 tabindex="-1">${group.name}</h1>` + group.moves.map(
-    ([name, equipment, id, ...cues], index) => `<article class="exercise"><span class="dose" aria-label="3 set, 12 təkrar">3 × 12</span>
-    <span class="label">Hərəkət ${index + 1}</span><h2>${name}</h2><span class="muted">${equipment}</span>
-    <div class="poses"><figure>${diagram(id,0)}<figcaption>Başlanğıc</figcaption></figure><figure>${diagram(id,1)}<figcaption>Son vəziyyət</figcaption></figure></div>
-    <details><summary>Düzgün icra</summary><ul>${cues.map(cue => `<li>${cue}</li>`).join('')}</ul></details></article>`
-  ).join('');
-}
 
-let lastGroup = '';
-app.addEventListener('click', event => {
-  const groupButton = event.target.closest('[data-group]');
-  if (groupButton) {
-    lastGroup = groupButton.dataset.group;
-    location.hash = lastGroup;
-  } else if (event.target.closest('.back')) {
-    location.hash = '';
-  }
-});
-window.addEventListener('hashchange', () => {
-  render();
-  window.scrollTo(0,0);
-  const target = app.querySelector('h1[tabindex]') || app.querySelector(`[data-group="${lastGroup}"]`);
-  target?.focus({preventScroll:true});
-});
-render();
+export {groups, anatomy, diagram};
