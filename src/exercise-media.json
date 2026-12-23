@@ -14,16 +14,6 @@
   "kurek-4": [
     {
       "kind": "video",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Bent-over_row_-_exercise_demonstration_video.webm",
-      "height": 720,
-      "source": "Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Bent-over_row_-_exercise_demonstration_video.webm",
-      "author": "FitnessScape",
-      "license": "CC BY 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
-    },
-    {
-      "kind": "video",
       "url": "https://wger.de/media/exercise-video/83/3719fa1a-33f3-44f8-a521-44f26731f7cf.mp4",
       "height": 1080,
       "source": "wger",
@@ -35,27 +25,15 @@
   ],
   "legExtension": [
     {
-      "kind": "video",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Leg_extension_exercise_demonstration.webm",
-      "height": 1280,
-      "source": "Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Leg_extension_exercise_demonstration.webm",
-      "author": "Your Move",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/my33uHU.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
     }
   ],
   "pulldown": [
-    {
-      "kind": "video",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Lat_pulldown_exercise_demonstration.webm",
-      "height": 1280,
-      "source": "Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Lat_pulldown_exercise_demonstration.webm",
-      "author": "Your Move",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
     {
       "kind": "video",
       "url": "https://wger.de/media/exercise-video/355/f4e760e3-bc34-4aa1-a1b4-650a07338377.mp4",
@@ -70,16 +48,6 @@
   "legPress": [
     {
       "kind": "video",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Muscle_Strengthening_at_the_Gym_-_Seated_Leg_Press.webm",
-      "height": 240,
-      "source": "Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Muscle_Strengthening_at_the_Gym_-_Seated_Leg_Press.webm",
-      "author": "Centers for Disease Control and Prevention",
-      "license": "Public domain",
-      "licenseUrl": null
-    },
-    {
-      "kind": "video",
       "url": "https://wger.de/media/exercise-video/371/ead7ed04-41e9-46f2-86c4-72694229ba72.mp4",
       "height": 1080,
       "source": "wger",
@@ -91,14 +59,12 @@
   ],
   "press": [
     {
-      "kind": "video",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Muscle_Strengthening_at_the_Gym_-_Chest_Press.webm",
-      "height": 240,
-      "source": "Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Muscle_Strengthening_at_the_Gym_-_Chest_Press.webm",
-      "author": "Centers for Disease Control and Prevention",
-      "license": "Public domain",
-      "licenseUrl": null
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/DOoWcnA.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
     }
   ],
   "ciyin-2": [
@@ -133,15 +99,6 @@
       "author": "Your Move",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-      "kind": "vimeo",
-      "url": "https://player.vimeo.com/video/111036346",
-      "model": "female",
-      "source": "Precision Nutrition",
-      "page": "https://vimeo.com/111036346",
-      "author": "Precision Nutrition",
-      "license": "Rəsmi Vimeo embed"
     },
     {
       "kind": "vimeo",
@@ -199,15 +156,6 @@
       "author": "Goulart",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    {
-      "kind": "vimeo",
-      "url": "https://player.vimeo.com/video/111113503",
-      "model": "female",
-      "source": "Precision Nutrition",
-      "page": "https://vimeo.com/111113503",
-      "author": "Precision Nutrition",
-      "license": "Rəsmi Vimeo embed"
     },
     {
       "kind": "vimeo",
@@ -474,15 +422,6 @@
   "kurek-3": [
     {
       "kind": "vimeo",
-      "url": "https://player.vimeo.com/video/111054631",
-      "model": "female",
-      "source": "Precision Nutrition",
-      "page": "https://vimeo.com/111054631",
-      "author": "Precision Nutrition",
-      "license": "Rəsmi Vimeo embed"
-    },
-    {
-      "kind": "vimeo",
       "url": "https://player.vimeo.com/video/121849807",
       "model": "male",
       "source": "Precision Nutrition",
@@ -494,15 +433,6 @@
   "ayaq-3": [
     {
       "kind": "vimeo",
-      "url": "https://player.vimeo.com/video/111121974",
-      "model": "female",
-      "source": "Precision Nutrition",
-      "page": "https://vimeo.com/111121974",
-      "author": "Precision Nutrition",
-      "license": "Rəsmi Vimeo embed"
-    },
-    {
-      "kind": "vimeo",
       "url": "https://player.vimeo.com/video/121851656",
       "model": "male",
       "source": "Precision Nutrition",
@@ -512,15 +442,6 @@
     }
   ],
   "ayaq-4": [
-    {
-      "kind": "vimeo",
-      "url": "https://player.vimeo.com/video/111117186",
-      "model": "female",
-      "source": "Precision Nutrition",
-      "page": "https://vimeo.com/111117186",
-      "author": "Precision Nutrition",
-      "license": "Rəsmi Vimeo embed"
-    },
     {
       "kind": "vimeo",
       "url": "https://player.vimeo.com/video/121851469",
@@ -612,15 +533,6 @@
     },
     {
       "kind": "vimeo",
-      "url": "https://player.vimeo.com/video/111043986",
-      "model": "female",
-      "source": "Precision Nutrition",
-      "page": "https://vimeo.com/111043986",
-      "author": "Precision Nutrition",
-      "license": "Rəsmi Vimeo embed"
-    },
-    {
-      "kind": "vimeo",
       "url": "https://player.vimeo.com/video/121835942",
       "model": "male",
       "source": "Precision Nutrition",
@@ -662,15 +574,6 @@
   "import-band-pull-apart-band": [
     {
       "kind": "vimeo",
-      "url": "https://player.vimeo.com/video/111033315",
-      "model": "female",
-      "source": "Precision Nutrition",
-      "page": "https://vimeo.com/111033315",
-      "author": "Precision Nutrition",
-      "license": "Rəsmi Vimeo embed"
-    },
-    {
-      "kind": "vimeo",
       "url": "https://player.vimeo.com/video/121809963",
       "model": "male",
       "source": "Precision Nutrition",
@@ -680,15 +583,6 @@
     }
   ],
   "import-barbell-curl-barbell": [
-    {
-      "kind": "vimeo",
-      "url": "https://player.vimeo.com/video/111040674",
-      "model": "female",
-      "source": "Precision Nutrition",
-      "page": "https://vimeo.com/111040674",
-      "author": "Precision Nutrition",
-      "license": "Rəsmi Vimeo embed"
-    },
     {
       "kind": "vimeo",
       "url": "https://player.vimeo.com/video/121830740",
@@ -702,15 +596,6 @@
   "import-barbell-deadlift-barbell": [
     {
       "kind": "vimeo",
-      "url": "https://player.vimeo.com/video/111040676",
-      "model": "female",
-      "source": "Precision Nutrition",
-      "page": "https://vimeo.com/111040676",
-      "author": "Precision Nutrition",
-      "license": "Rəsmi Vimeo embed"
-    },
-    {
-      "kind": "vimeo",
       "url": "https://player.vimeo.com/video/121834063",
       "model": "male",
       "source": "Precision Nutrition",
@@ -720,15 +605,6 @@
     }
   ],
   "import-barbell-glute-bridge-barbell": [
-    {
-      "kind": "vimeo",
-      "url": "https://player.vimeo.com/video/111043114",
-      "model": "female",
-      "source": "Precision Nutrition",
-      "page": "https://vimeo.com/111043114",
-      "author": "Precision Nutrition",
-      "license": "Rəsmi Vimeo embed"
-    },
     {
       "kind": "vimeo",
       "url": "https://player.vimeo.com/video/121834949",
@@ -742,15 +618,6 @@
   "import-barbell-hip-thrust-barbell": [
     {
       "kind": "vimeo",
-      "url": "https://player.vimeo.com/video/111043384",
-      "model": "female",
-      "source": "Precision Nutrition",
-      "page": "https://vimeo.com/111043384",
-      "author": "Precision Nutrition",
-      "license": "Rəsmi Vimeo embed"
-    },
-    {
-      "kind": "vimeo",
       "url": "https://player.vimeo.com/video/121834950",
       "model": "male",
       "source": "Precision Nutrition",
@@ -760,15 +627,6 @@
     }
   ],
   "import-chin-up-bodyweight": [
-    {
-      "kind": "vimeo",
-      "url": "https://player.vimeo.com/video/111054636",
-      "model": "female",
-      "source": "Precision Nutrition",
-      "page": "https://vimeo.com/111054636",
-      "author": "Precision Nutrition",
-      "license": "Rəsmi Vimeo embed"
-    },
     {
       "kind": "vimeo",
       "url": "https://player.vimeo.com/video/121849809",
@@ -782,15 +640,6 @@
   "qol-arxasi-4": [
     {
       "kind": "vimeo",
-      "url": "https://player.vimeo.com/video/111054638",
-      "model": "female",
-      "source": "Precision Nutrition",
-      "page": "https://vimeo.com/111054638",
-      "author": "Precision Nutrition",
-      "license": "Rəsmi Vimeo embed"
-    },
-    {
-      "kind": "vimeo",
       "url": "https://player.vimeo.com/video/121849811",
       "model": "male",
       "source": "Precision Nutrition",
@@ -800,15 +649,6 @@
     }
   ],
   "import-dead-bug-bodyweight": [
-    {
-      "kind": "vimeo",
-      "url": "https://player.vimeo.com/video/111109110",
-      "model": "female",
-      "source": "Precision Nutrition",
-      "page": "https://vimeo.com/111109110",
-      "author": "Precision Nutrition",
-      "license": "Rəsmi Vimeo embed"
-    },
     {
       "kind": "vimeo",
       "url": "https://player.vimeo.com/video/121850313",
@@ -822,15 +662,6 @@
   "import-dumbbell-floor-press-dumbbell": [
     {
       "kind": "vimeo",
-      "url": "https://player.vimeo.com/video/111114454",
-      "model": "female",
-      "source": "Precision Nutrition",
-      "page": "https://vimeo.com/111114454",
-      "author": "Precision Nutrition",
-      "license": "Rəsmi Vimeo embed"
-    },
-    {
-      "kind": "vimeo",
       "url": "https://player.vimeo.com/video/121851279",
       "model": "male",
       "source": "Precision Nutrition",
@@ -840,15 +671,6 @@
     }
   ],
   "import-face-pull-cable": [
-    {
-      "kind": "vimeo",
-      "url": "https://player.vimeo.com/video/111126229",
-      "model": "female",
-      "source": "Precision Nutrition",
-      "page": "https://vimeo.com/111126229",
-      "author": "Precision Nutrition",
-      "license": "Rəsmi Vimeo embed"
-    },
     {
       "kind": "vimeo",
       "url": "https://player.vimeo.com/video/121852160",
@@ -862,15 +684,6 @@
   "import-inchworm-bodyweight": [
     {
       "kind": "vimeo",
-      "url": "https://player.vimeo.com/video/111242695",
-      "model": "female",
-      "source": "Precision Nutrition",
-      "page": "https://vimeo.com/111242695",
-      "author": "Precision Nutrition",
-      "license": "Rəsmi Vimeo embed"
-    },
-    {
-      "kind": "vimeo",
       "url": "https://player.vimeo.com/video/121949481",
       "model": "male",
       "source": "Precision Nutrition",
@@ -880,15 +693,6 @@
     }
   ],
   "import-inverted-row-other": [
-    {
-      "kind": "vimeo",
-      "url": "https://player.vimeo.com/video/111241988",
-      "model": "female",
-      "source": "Precision Nutrition",
-      "page": "https://vimeo.com/111241988",
-      "author": "Precision Nutrition",
-      "license": "Rəsmi Vimeo embed"
-    },
     {
       "kind": "vimeo",
       "url": "https://player.vimeo.com/video/121951974",
@@ -902,15 +706,6 @@
   "import-pallof-press-cable": [
     {
       "kind": "vimeo",
-      "url": "https://player.vimeo.com/video/111469204",
-      "model": "female",
-      "source": "Precision Nutrition",
-      "page": "https://vimeo.com/111469204",
-      "author": "Precision Nutrition",
-      "license": "Rəsmi Vimeo embed"
-    },
-    {
-      "kind": "vimeo",
       "url": "https://player.vimeo.com/video/122354416",
       "model": "male",
       "source": "Precision Nutrition",
@@ -920,15 +715,6 @@
     }
   ],
   "import-plank-bodyweight": [
-    {
-      "kind": "vimeo",
-      "url": "https://player.vimeo.com/video/111471004",
-      "model": "female",
-      "source": "Precision Nutrition",
-      "page": "https://vimeo.com/111471004",
-      "author": "Precision Nutrition",
-      "license": "Rəsmi Vimeo embed"
-    },
     {
       "kind": "vimeo",
       "url": "https://player.vimeo.com/video/122355869",
@@ -942,15 +728,6 @@
   "import-reverse-crunch-bodyweight": [
     {
       "kind": "vimeo",
-      "url": "https://player.vimeo.com/video/111481752",
-      "model": "female",
-      "source": "Precision Nutrition",
-      "page": "https://vimeo.com/111481752",
-      "author": "Precision Nutrition",
-      "license": "Rəsmi Vimeo embed"
-    },
-    {
-      "kind": "vimeo",
       "url": "https://player.vimeo.com/video/122683376",
       "model": "male",
       "source": "Precision Nutrition",
@@ -960,15 +737,6 @@
     }
   ],
   "import-seated-dumbbell-curl-dumbbell": [
-    {
-      "kind": "vimeo",
-      "url": "https://player.vimeo.com/video/111522885",
-      "model": "female",
-      "source": "Precision Nutrition",
-      "page": "https://vimeo.com/111522885",
-      "author": "Precision Nutrition",
-      "license": "Rəsmi Vimeo embed"
-    },
     {
       "kind": "vimeo",
       "url": "https://player.vimeo.com/video/122797098",
@@ -982,15 +750,6 @@
   "import-single-leg-glute-bridge-bodyweight": [
     {
       "kind": "vimeo",
-      "url": "https://player.vimeo.com/video/111546505",
-      "model": "female",
-      "source": "Precision Nutrition",
-      "page": "https://vimeo.com/111546505",
-      "author": "Precision Nutrition",
-      "license": "Rəsmi Vimeo embed"
-    },
-    {
-      "kind": "vimeo",
       "url": "https://player.vimeo.com/video/123358572",
       "model": "male",
       "source": "Precision Nutrition",
@@ -1000,15 +759,6 @@
     }
   ],
   "import-trap-bar-deadlift-other": [
-    {
-      "kind": "vimeo",
-      "url": "https://player.vimeo.com/video/112072003",
-      "model": "female",
-      "source": "Precision Nutrition",
-      "page": "https://vimeo.com/112072003",
-      "author": "Precision Nutrition",
-      "license": "Rəsmi Vimeo embed"
-    },
     {
       "kind": "vimeo",
       "url": "https://player.vimeo.com/video/124064396",
@@ -1022,15 +772,6 @@
   "import-band-assisted-pull-up-band": [
     {
       "kind": "vimeo",
-      "url": "https://player.vimeo.com/video/111033880",
-      "model": "female",
-      "source": "Precision Nutrition",
-      "page": "https://vimeo.com/111033880",
-      "author": "Precision Nutrition",
-      "license": "Rəsmi Vimeo embed"
-    },
-    {
-      "kind": "vimeo",
       "url": "https://player.vimeo.com/video/121824709",
       "model": "male",
       "source": "Precision Nutrition",
@@ -1040,15 +781,6 @@
     }
   ],
   "import-barbell-front-squat-barbell": [
-    {
-      "kind": "vimeo",
-      "url": "https://player.vimeo.com/video/111043107",
-      "model": "female",
-      "source": "Precision Nutrition",
-      "page": "https://vimeo.com/111043107",
-      "author": "Precision Nutrition",
-      "license": "Rəsmi Vimeo embed"
-    },
     {
       "kind": "vimeo",
       "url": "https://player.vimeo.com/video/121834068",
@@ -1062,15 +794,6 @@
   "import-burpee-bodyweight": [
     {
       "kind": "vimeo",
-      "url": "https://player.vimeo.com/video/111052882",
-      "model": "female",
-      "source": "Precision Nutrition",
-      "page": "https://vimeo.com/111052882",
-      "author": "Precision Nutrition",
-      "license": "Rəsmi Vimeo embed"
-    },
-    {
-      "kind": "vimeo",
       "url": "https://player.vimeo.com/video/121837274",
       "model": "male",
       "source": "Precision Nutrition",
@@ -1080,15 +803,6 @@
     }
   ],
   "import-side-plank-bodyweight": [
-    {
-      "kind": "vimeo",
-      "url": "https://player.vimeo.com/video/111522888",
-      "model": "female",
-      "source": "Precision Nutrition",
-      "page": "https://vimeo.com/111522888",
-      "author": "Precision Nutrition",
-      "license": "Rəsmi Vimeo embed"
-    },
     {
       "kind": "vimeo",
       "url": "https://player.vimeo.com/video/122797100",

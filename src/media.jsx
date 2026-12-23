@@ -31,11 +31,12 @@ function manualMedia(value, author, license) {
 
 export function Credit({item}) {
   if (!item) return null;
+  const licenseLabel = item.license==='Unlicense' ? 'İctimai mülkiyyət (mənbə məlumatı)' : item.license;
   return <span className="text-xs text-muted">
     <a className="underline" href={item.page ?? item.url} target="_blank" rel="noreferrer">{item.source ?? item.name}</a>
     {item.author && ' · '+item.author}
     {item.license && <> · {item.licenseUrl
-      ? <a className="underline" href={item.licenseUrl} target="_blank" rel="noreferrer">{item.license}</a> : item.license}</>}
+      ? <a className="underline" href={item.licenseUrl} target="_blank" rel="noreferrer">{licenseLabel}</a> : licenseLabel}</>}
   </span>;
 }
 
@@ -78,7 +79,7 @@ export function ExerciseMedia({move, override, onOverride, photoCredit}) {
   return <section className="mt-4" aria-label="Hərəkətin nümayişi">
     {filtered.length>1 && <label className="mb-2 block text-sm font-semibold">Nümayiş
       <select className="library-input mt-1" value={asset?.url??''} onChange={e=>select(e.target.value)}>
-        {filtered.map(item=><option key={item.url} value={item.url}>{labels[item.kind]} · {item.model==='female'?'Qadın · ':item.model==='male'?'Kişi · ':''}{item.source}</option>)}
+        {filtered.map(item=><option key={item.url} value={item.url}>{labels[item.kind]} · {item.model==='male'?'Kişi · ':''}{item.source}</option>)}
       </select>
     </label>}
     {available ? <>
@@ -96,7 +97,7 @@ export function ExerciseMedia({move, override, onOverride, photoCredit}) {
       </div>
     </> : <>
       {move.photo && <img className="form-photo" src={move.photo} alt={move.name+' — icra görünüşü'} onError={event=>{event.currentTarget.hidden=true;}}/>}
-      <p className="mt-2 text-sm text-muted">{sources.length ? 'Nümayiş yüklənmədi.' : 'Bu hərəkət üçün təsdiqlənmiş video və ya GIF yoxdur.'}</p>
+      <p className="mt-2 text-sm text-muted">{sources.length ? 'Nümayiş yüklənmədi.' : 'Bu kartda şəkil və ya icra təlimatı var. Uyğun video və ya GIF hələ əlavə edilməyib.'}</p>
       <Credit item={photoCredit}/>
     </>}
     <details className="mt-3 text-sm">
