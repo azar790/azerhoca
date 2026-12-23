@@ -48,11 +48,6 @@ button:focus-visible { outline: 3px solid #754bdf; outline-offset: 3px; }
 .primary:hover { background: #3b286e; }
 dialog { margin: auto; width: min(530px,calc(100% - 24px)); max-height: calc(100dvh - 24px); overflow: auto; border-radius: 22px; background: white; color: #1c1930; }
 dialog::backdrop { background: #191427b5; }
-.motion svg { width: 100%; height: 125px; }
-.motion svg [stroke="#cbff63"] { stroke: #6c43c6; }
-.motion svg [stroke="#a6b29f"] { stroke: #857b9b; }
-.motion svg [fill="#a6b29f"] { fill: #857b9b; }
-.motion svg [stroke="#f3f5eb"] { stroke: #4b3a68; }
 .step { display: grid; place-items: center; align-self: start; flex: 0 0 25px; height: 25px; border-radius: 8px; background: #e7dfff; color: #513a89; font-weight: 800; }
 .set-button { min-height: 52px; border-radius: 10px; background: #f1edf9; color: #4b376d; font-weight: 800; }
 .set-button small { display: block; font-weight: 500; }
@@ -61,3 +56,7 @@ progress { accent-color: #ffaf83; }
 @media (min-width:640px) { .nav-button { padding-inline: 13px; font-size: .88rem; } .muscle { font-size: .9rem; min-height: 102px; } .muscle-body svg { width: 78px; height: 64px; } }
 @media (max-width:380px) { .shell { width: calc(100% - 24px); } .nav-button svg { display: none; } .hero-body { right: -13%; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; } }
+
+.demo-video { width: 100%; max-height: 52dvh; aspect-ratio: 4 / 3; object-fit: contain; border-radius: 13px; background: #141427; }
+.form-anatomy svg { width: 100%; height: 82px; }
+.form-anatomy svg [stroke="#cbff63"] { stroke: #8c42dd; }

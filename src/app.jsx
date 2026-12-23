@@ -1,12 +1,14 @@
 import React, {useEffect, useRef, useState} from 'react';
 import {createRoot} from 'react-dom/client';
 import {catalog} from './catalog.js';
-import {anatomy, diagram} from './legacy.js';
+import {anatomy} from './legacy.js';
+import {formDetails} from './form.js';
+import videos from './videos.json';
 import './style.css';
 
 const types = {all:'Hamısı', machine:'Aparat', free:'Sərbəst çəki'};
 const groupColors = ['peach','blue','lavender','mint','amber','rose'];
-const moves = new Map(catalog.flatMap(group => group.moves.map(move => [move.id, move])));
+const moves = new Map(catalog.flatMap(group => group.moves.map(move => [move.id, {...move, zone:group.zone}])));
 const icons = {
   logo:'M3 10v4m4-8v12m10-12v12m4-8v4M7 12h10',
   library:'M4 5h6v6H4z M14 5h6v6h-6z M4 15h6v6H4z M14 15h6v6h-6z',
@@ -41,7 +43,14 @@ function Illustration({html, className = ''}) {
 }
 function ExerciseModal({move, selected, onToggle, onClose}) {
   const panel = useRef(null);
-  const [phase,setPhase] = useState(0);
+  const video = useRef(null);
+  const [speed,setSpeed] = useState(1);
+  const demo = videos[move.id];
+  const {muscles, position} = formDetails(move.id);
+  function changeSpeed(next) {
+    video.current.playbackRate = next;
+    setSpeed(next);
+  }
   useEffect(() => {
     const dialog = panel.current;
     dialog.showModal();
@@ -55,12 +64,27 @@ function ExerciseModal({move, selected, onToggle, onClose}) {
       </div>
       <h2 id="exercise-name" className="mt-4 text-3xl font-black tracking-tight">{move.name}</h2>
       <div className="mt-2 flex items-center justify-between gap-3 text-sm text-muted"><span>{move.equipment}</span><span className="dose">3 × 12</span></div>
-      {move.visual && <div className="mt-4 rounded-2xl bg-[#f2efff] p-3">
-        <Illustration className="motion" html={diagram(move.visual, phase)}/>
-        <div className="flex justify-center gap-2">
-          {['Başlanğıc','Son vəziyyət'].map((label,index) => <button key={label} className="filter" aria-pressed={phase===index} onClick={() => setPhase(index)}>{label}</button>)}
+      {demo ? <section className="mt-4">
+        <h3 className="mb-2 font-extrabold">Real insanla icra</h3>
+        <video ref={video} className="demo-video" src={demo.url} controls playsInline loop muted preload="metadata" aria-label={move.name + ' videosu'}/>
+        <div className="mt-2 flex flex-wrap items-center justify-between gap-2">
+          <div className="flex gap-2" role="group" aria-label="Oxutma sürəti">
+            {[0.5,1].map(rate => <button key={rate} className="filter" aria-pressed={speed===rate} onClick={() => changeSpeed(rate)}>{rate===0.5?'0,5× Yavaş':'1× Normal'}</button>)}
+          </div>
+          <div className="text-xs text-muted">
+            <a className="underline" href={'https://wger.de/en/exercise/'+demo.exercise+'/view/'} target="_blank" rel="noreferrer">wger · {demo.author}</a>
+            {' · '}<a className="underline" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>
+          </div>
         </div>
-      </div>}
+      </section> : <p className="mt-4 rounded-xl bg-[#f6f5fa] p-3 text-sm text-muted">Bu aparat və ya tutuş variantı üçün nümayiş videosu hələ əlavə edilməyib.</p>}
+      <div className="mt-4 grid grid-cols-[74px_1fr] items-center gap-3 rounded-xl bg-[#f2efff] p-3">
+        <Illustration className="form-anatomy" html={anatomy(move.zone)}/>
+        <div>
+          <h3 className="text-sm font-extrabold">Əsas işləyən əzələlər</h3>
+          <ul className="mt-1 flex flex-wrap gap-1">{muscles.map(muscle => <li className="dose" key={muscle}>{muscle}</li>)}</ul>
+        </div>
+      </div>
+      <div className="mt-3 rounded-xl bg-[#ffefe4] p-3 text-sm leading-relaxed"><h3 className="font-extrabold">Tutuş və bədən mövqeyi</h3>{position}</div>
       <ol className="my-5 grid gap-2">
         {move.steps.map((step,index) => <li key={step} className="flex gap-3 rounded-xl bg-[#f6f5fa] p-3 text-sm leading-relaxed"><span className="step">{index+1}</span><div><strong className="block">{['Hazırlıq','Hərəkət','Nəzarət'][index]}</strong>{step}</div></li>)}
       </ol>
@@ -73,7 +97,7 @@ function ExerciseCard({move, selected, open, toggle}) {
   return <article className="exercise-card">
     <div className="flex items-start justify-between gap-3">
       <span className={'equipment-icon ' + move.type}><Icon name={move.type} size={24}/></span>
-      <span className="dose">3 × 12</span>
+      <div className="flex items-center gap-2">{videos[move.id] && <span className="text-xs font-bold text-muted">▶ Video</span>}<span className="dose">3 × 12</span></div>
     </div>
     <h3 className="mt-3 text-lg leading-tight font-extrabold">{move.name}</h3>
     <p className="mt-1 text-sm text-muted">{move.equipment}</p>
@@ -178,7 +202,7 @@ function App() {
             {Object.entries(types).map(([key,label]) => <button className="filter" key={key} aria-pressed={filter===key} onClick={() => setFilter(key)}>{key!=='all' && <Icon name={key} size={16}/>} {label}</button>)}
           </div>
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {exercises.map(move => <ExerciseCard key={move.id} move={move} selected={plan.includes(move.id)} open={() => setActive(move)} toggle={() => togglePlan(move.id)}/>)}
+            {exercises.map(move => <ExerciseCard key={move.id} move={move} selected={plan.includes(move.id)} open={() => setActive(moves.get(move.id))} toggle={() => togglePlan(move.id)}/>)}
           </div>
         </section>
       </> : <section className="mx-auto max-w-[720px]">

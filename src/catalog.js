@@ -46,10 +46,10 @@ const additions = {
   ],
 };
 
-const freeVisuals = new Set(['curl', 'extension', 'raise']);
+const freeWeights = new Set(['curl', 'extension', 'raise']);
 export const catalog = groups.map(group => {
-  const originals = group.moves.map(([name, equipment, visual, ...steps]) => ({
-    id: visual, name, equipment, visual, steps, type: freeVisuals.has(visual) ? 'free' : 'machine',
+  const originals = group.moves.map(([name, equipment, id, ...steps]) => ({
+    id, name, equipment, steps, type: freeWeights.has(id) ? 'free' : 'machine',
   }));
   const more = additions[group.id].map(([type, name, equipment, ...steps], index) => ({
     id: group.id + '-' + index, type, name, equipment, steps,
