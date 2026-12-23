@@ -61,6 +61,8 @@ const entries = {
 };
 
 export function formDetails(id) {
-  const [muscles, position] = entries[id];
+  const form = entries[id];
+  if (!form) return null;
+  const [muscles, position] = form;
   return {muscles, position};
 }

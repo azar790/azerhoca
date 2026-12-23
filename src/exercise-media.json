@@ -1,220 +1,1102 @@
 {
-  "press": {
-    "gif": {
-      "id": "DOoWcnA",
-      "url": "https://static.exercisedb.dev/media/DOoWcnA.gif"
+  "sine-4": [
+    {
+      "kind": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Barbell_bench_press_exercise_demonstration.webm",
+      "height": 1280,
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Barbell_bench_press_exercise_demonstration.webm",
+      "author": "Your Move",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
-  },
-  "sine-0": {
-    "gif": {
-      "id": "o17Jfkt",
-      "url": "https://static.exercisedb.dev/media/o17Jfkt.gif"
-    }
-  },
-  "sine-1": {
-    "gif": {
-      "id": "Pr9Rhf4",
-      "url": "https://static.exercisedb.dev/media/Pr9Rhf4.gif"
-    }
-  },
-  "sine-2": {
-    "gif": {
-      "id": "SpYC0Kp",
-      "url": "https://static.exercisedb.dev/media/SpYC0Kp.gif"
-    }
-  },
-  "sine-4": {
-    "gif": {
-      "id": "EIeI8Vf",
-      "url": "https://static.exercisedb.dev/media/EIeI8Vf.gif"
+  ],
+  "kurek-4": [
+    {
+      "kind": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Bent-over_row_-_exercise_demonstration_video.webm",
+      "height": 720,
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Bent-over_row_-_exercise_demonstration_video.webm",
+      "author": "FitnessScape",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
-    "recording": {
-      "url": "https://raw.githubusercontent.com/luisaraujoc/free-exercise-db-api/38c5670c3210f69268a0255bdb2cb3edcb596c46/.github/media/barbell-bench-press.gif"
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/83/3719fa1a-33f3-44f8-a521-44f26731f7cf.mp4",
+      "height": 1080,
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/83/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
-  },
-  "curl": {
-    "gif": {
-      "id": "NbVPDMW",
-      "url": "https://static.exercisedb.dev/media/NbVPDMW.gif"
+  ],
+  "legExtension": [
+    {
+      "kind": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Leg_extension_exercise_demonstration.webm",
+      "height": 1280,
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Leg_extension_exercise_demonstration.webm",
+      "author": "Your Move",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
-  },
-  "qol-qabagi-0": {
-    "gif": {
-      "id": "ye84CTU",
-      "url": "https://static.exercisedb.dev/media/ye84CTU.gif"
+  ],
+  "pulldown": [
+    {
+      "kind": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Lat_pulldown_exercise_demonstration.webm",
+      "height": 1280,
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Lat_pulldown_exercise_demonstration.webm",
+      "author": "Your Move",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/355/f4e760e3-bc34-4aa1-a1b4-650a07338377.mp4",
+      "height": 1080,
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/355/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
-  },
-  "qol-qabagi-2": {
-    "gif": {
-      "id": "2NpxjC1",
-      "url": "https://static.exercisedb.dev/media/2NpxjC1.gif"
+  ],
+  "legPress": [
+    {
+      "kind": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Muscle_Strengthening_at_the_Gym_-_Seated_Leg_Press.webm",
+      "height": 240,
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Muscle_Strengthening_at_the_Gym_-_Seated_Leg_Press.webm",
+      "author": "Centers for Disease Control and Prevention",
+      "license": "Public domain",
+      "licenseUrl": null
+    },
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/371/ead7ed04-41e9-46f2-86c4-72694229ba72.mp4",
+      "height": 1080,
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/371/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
-  },
-  "qol-qabagi-3": {
-    "gif": {
-      "id": "6TG6x2w",
-      "url": "https://static.exercisedb.dev/media/6TG6x2w.gif"
+  ],
+  "press": [
+    {
+      "kind": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Muscle_Strengthening_at_the_Gym_-_Chest_Press.webm",
+      "height": 240,
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Muscle_Strengthening_at_the_Gym_-_Chest_Press.webm",
+      "author": "Centers for Disease Control and Prevention",
+      "license": "Public domain",
+      "licenseUrl": null
     }
-  },
-  "qol-qabagi-4": {
-    "gif": {
-      "id": "ae9UoXQ",
-      "url": "https://static.exercisedb.dev/media/ae9UoXQ.gif"
+  ],
+  "ciyin-2": [
+    {
+      "kind": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/How_To_Properly_Dumbbell_Shoulder_Press.webm",
+      "height": 1080,
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:How_To_Properly_Dumbbell_Shoulder_Press.webm",
+      "author": "Colossus Fitness",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+    },
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/567/f8d771f9-492f-4743-a45d-747a3ef735ae.mp4",
+      "height": 1080,
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/567/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
-  },
-  "qol-arxasi-0": {
-    "gif": {
-      "id": "BRImeP8",
-      "url": "https://static.exercisedb.dev/media/BRImeP8.gif"
+  ],
+  "import-barbell-back-squat-barbell": [
+    {
+      "kind": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Barbell_back_squat_exercise_demonstration.webm",
+      "height": 1280,
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Barbell_back_squat_exercise_demonstration.webm",
+      "author": "Your Move",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/111036346",
+      "model": "female",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/111036346",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    },
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/121830733",
+      "model": "male",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/121830733",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
     }
-  },
-  "kurek-1": {
-    "gif": {
-      "id": "kiJ4Z2K",
-      "url": "https://static.exercisedb.dev/media/kiJ4Z2K.gif"
+  ],
+  "commons-kettlebell-farmer-walk": [
+    {
+      "kind": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Kettlebell_Farmer_Walks.webm",
+      "height": 480,
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Kettlebell_Farmer_Walks.webm",
+      "author": "Taco fleur",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
-  },
-  "kurek-2": {
-    "gif": {
-      "id": "C0MA9bC",
-      "url": "https://static.exercisedb.dev/media/C0MA9bC.gif"
+  ],
+  "import-hanging-leg-raise-bodyweight": [
+    {
+      "kind": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Leg_raises_-_exercise_demonstration_video.webm",
+      "height": 720,
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Leg_raises_-_exercise_demonstration_video.webm",
+      "author": "FitnessScape",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     }
-  },
-  "kurek-3": {
-    "gif": {
-      "id": "7vG5o25",
-      "url": "https://static.exercisedb.dev/media/7vG5o25.gif"
+  ],
+  "sine-0": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/1773/616c91f9-2970-4632-958f-a41a4a699bdd.MP4",
+      "height": 1080,
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/1773/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
-  },
-  "kurek-4": {
-    "gif": {
-      "id": "eZyBC3j",
-      "url": "https://static.exercisedb.dev/media/eZyBC3j.gif"
+  ],
+  "sine-2": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/75/9b11376f-ba10-4e74-b43d-fd22a077e960.mp4",
+      "height": 1080,
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/75/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/111113503",
+      "model": "female",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/111113503",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    },
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/121850880",
+      "model": "male",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/121850880",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
     }
-  },
-  "ayaq-4": {
-    "gif": {
-      "id": "SSsBDwB",
-      "url": "https://static.exercisedb.dev/media/SSsBDwB.gif"
+  ],
+  "sine-3": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/537/e8987644-a057-43e4-a404-b9794dfe23ad.mp4",
+      "height": 1080,
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/537/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
-  },
-  "fly": {
-    "gif": {
-      "id": "v3xmPAR",
-      "url": "https://static.exercisedb.dev/media/v3xmPAR.gif"
+  ],
+  "curl": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/92/4b2bd6aa-6104-48c1-a7db-4a333dc2aff0.mp4",
+      "height": 1080,
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/92/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
-  },
-  "overhead": {
-    "gif": {
-      "id": "CggQhII",
-      "url": "https://static.exercisedb.dev/media/CggQhII.gif"
+  ],
+  "qol-qabagi-1": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/95/22181867-591a-4e3a-a548-f6ac18c1df8e.mp4",
+      "height": 1080,
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/95/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
-  },
-  "qol-qabagi-1": {
-    "gif": {
-      "id": "YTur5nR",
-      "url": "https://static.exercisedb.dev/media/YTur5nR.gif"
+  ],
+  "qol-qabagi-2": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/272/90caa959-13da-4620-94cb-d99212158bb8.mp4",
+      "height": 1080,
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/272/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
-  },
-  "qol-arxasi-4": {
-    "gif": {
-      "id": "J6Dx1Mu",
-      "url": "https://static.exercisedb.dev/media/J6Dx1Mu.gif"
+  ],
+  "pushdown": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/1900/f7a3e1ae-0cc7-4988-a82e-58e7a5a8e215.MP4",
+      "height": 1080,
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/1900/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
-  },
-  "ciyin-1": {
-    "gif": {
-      "id": "wEulIzp",
-      "url": "https://static.exercisedb.dev/media/wEulIzp.gif"
+  ],
+  "extension": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/211/12fa59a1-5578-4b5c-bb23-f71bc98afa09.MP4",
+      "height": 1080,
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/211/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
-  },
-  "ciyin-3": {
-    "gif": {
-      "id": "v1qBec9",
-      "url": "https://static.exercisedb.dev/media/v1qBec9.gif"
+  ],
+  "qol-arxasi-1": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/1513/fd300c18-73e5-4441-a863-833e5bde49a2.MP4",
+      "height": 1080,
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/1513/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
-  },
-  "legExtension": {
-    "gif": {
-      "id": "my33uHU",
-      "url": "https://static.exercisedb.dev/media/my33uHU.gif"
+  ],
+  "qol-arxasi-2": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/245/dc3e5939-7f95-44a1-8329-a62941d04a84.MP4",
+      "height": 1080,
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/245/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
-  },
-  "legCurl": {
-    "gif": {
-      "id": "Zg3XY7P",
-      "url": "https://static.exercisedb.dev/media/Zg3XY7P.gif"
+  ],
+  "qol-arxasi-3": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/655/ccc244f4-5963-40f0-9135-b215c3b173cb.mp4",
+      "height": 1080,
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/655/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
-  },
-  "ayaq-2": {
-    "gif": {
-      "id": "yn8yg1r",
-      "url": "https://static.exercisedb.dev/media/yn8yg1r.gif"
+  ],
+  "overhead": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/543/73d2d156-0e3d-4a2b-8849-a3365863e83a.mp4",
+      "height": 1080,
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/543/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
-  },
-  "ayaq-5": {
-    "gif": {
-      "id": "dPmaUaU",
-      "url": "https://static.exercisedb.dev/media/dPmaUaU.gif"
+  ],
+  "raise": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/348/db747ec0-6f38-4735-a0e4-5e5048a7536c.mp4",
+      "height": 1080,
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/348/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
-  },
-  "kurek-0": {
-    "gif": {
-      "id": "7I6LNUG",
-      "url": "https://static.exercisedb.dev/media/7I6LNUG.gif"
+  ],
+  "ciyin-0": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/1775/a0d24896-15c7-402b-ab00-3c8289b62615.mp4",
+      "height": 1080,
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/1775/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
-  },
-  "qol-arxasi-3": {
-    "gif": {
-      "id": "W6PxUkg",
-      "url": "https://static.exercisedb.dev/media/W6PxUkg.gif"
+  ],
+  "ciyin-1": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/349/c4f0a4e3-fac5-427e-952e-32f68f759730.mp4",
+      "height": 1080,
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/349/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
-  },
-  "pulldown": {
-    "gif": {
-      "id": "RVwzP10",
-      "url": "https://static.exercisedb.dev/media/RVwzP10.gif"
+  ],
+  "ciyin-4": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/687/5f488060-d579-42f3-b9db-a74f533a92e4.mp4",
+      "height": 1080,
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/687/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
-  },
-  "sine-3": {
-    "gif": {
-      "id": "B3Rxp6L",
-      "url": "https://static.exercisedb.dev/media/B3Rxp6L.gif"
+  ],
+  "row": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/512/ab5212dc-7bd7-499e-9cc1-c6449948fe1b.mp4",
+      "height": 1080,
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/512/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
-  },
-  "extension": {
-    "gif": {
-      "id": "kont8Ut",
-      "url": "https://static.exercisedb.dev/media/kont8Ut.gif"
+  ],
+  "kurek-0": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/380/ecf00a6d-4f92-4ee6-88eb-dbc4ba613120.mp4",
+      "height": 1080,
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/380/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
-  },
-  "ciyin-2": {
-    "gif": {
-      "id": "znQUdHY",
-      "url": "https://static.exercisedb.dev/media/znQUdHY.gif"
+  ],
+  "kurek-1": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/477/ad0da0a4-fe77-4c21-ba44-abb85a603f5f.mp4",
+      "height": 1080,
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/477/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
-  },
-  "row": {
-    "gif": {
-      "id": "Tq6gbK6",
-      "url": "https://static.exercisedb.dev/media/Tq6gbK6.gif"
+  ],
+  "kurek-2": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/81/e77555c7-8165-44c9-904d-2007471d8232.mp4",
+      "height": 1080,
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/81/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
-  },
-  "ayaq-0": {
-    "gif": {
-      "id": "Qa55kX1",
-      "url": "https://static.exercisedb.dev/media/Qa55kX1.gif"
+  ],
+  "legCurl": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/366/b230ec0b-1c08-4578-9d27-7e7fd5ff6392.mp4",
+      "height": 1080,
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/366/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
-  },
-  "qol-arxasi-2": {
-    "gif": {
-      "id": "mpKZGWz",
-      "url": "https://static.exercisedb.dev/media/mpKZGWz.gif"
+  ],
+  "ayaq-0": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/1414/c2928ee4-f89a-458c-aa44-eadc36049a17.mp4",
+      "height": 1080,
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/1414/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
-  },
-  "raise": {
-    "recording": {
-      "url": "https://raw.githubusercontent.com/luisaraujoc/free-exercise-db-api/38c5670c3210f69268a0255bdb2cb3edcb596c46/.github/media/dumbbell-lateral-raise.gif"
+  ],
+  "ayaq-1": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/590/aced4d22-1d08-49a0-90e8-09b2c07b7f00.mp4",
+      "height": 1080,
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/590/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
-  }
+  ],
+  "kurek-3": [
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/111054631",
+      "model": "female",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/111054631",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    },
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/121849807",
+      "model": "male",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/121849807",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    }
+  ],
+  "ayaq-3": [
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/111121974",
+      "model": "female",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/111121974",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    },
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/121851656",
+      "model": "male",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/121851656",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    }
+  ],
+  "ayaq-4": [
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/111117186",
+      "model": "female",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/111117186",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    },
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/121851469",
+      "model": "male",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/121851469",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    }
+  ],
+  "edb-01qpYSe": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/01qpYSe.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-standing-dumbbell-reverse-curl-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/0IgNjSM.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "edb-0jp9Rlz": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/0jp9Rlz.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "edb-0JtKWum": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/0JtKWum.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "edb-0S75mYG": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/0S75mYG.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "edb-0V2YQjW": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/0V2YQjW.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "edb-0xDpB4L": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/0xDpB4L.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "edb-0Yz8WdV": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/0Yz8WdV.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    },
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/111043986",
+      "model": "female",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/111043986",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    },
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/121835942",
+      "model": "male",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/121835942",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    }
+  ],
+  "edb-10Z2DXU": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/10Z2DXU.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-seated-calf-stretch-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/17bqEXD.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-lying-leg-curls-machine": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/17lJ1kr.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-band-pull-apart-band": [
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/111033315",
+      "model": "female",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/111033315",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    },
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/121809963",
+      "model": "male",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/121809963",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    }
+  ],
+  "import-barbell-curl-barbell": [
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/111040674",
+      "model": "female",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/111040674",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    },
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/121830740",
+      "model": "male",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/121830740",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    }
+  ],
+  "import-barbell-deadlift-barbell": [
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/111040676",
+      "model": "female",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/111040676",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    },
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/121834063",
+      "model": "male",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/121834063",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    }
+  ],
+  "import-barbell-glute-bridge-barbell": [
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/111043114",
+      "model": "female",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/111043114",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    },
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/121834949",
+      "model": "male",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/121834949",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    }
+  ],
+  "import-barbell-hip-thrust-barbell": [
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/111043384",
+      "model": "female",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/111043384",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    },
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/121834950",
+      "model": "male",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/121834950",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    }
+  ],
+  "import-chin-up-bodyweight": [
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/111054636",
+      "model": "female",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/111054636",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    },
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/121849809",
+      "model": "male",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/121849809",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    }
+  ],
+  "qol-arxasi-4": [
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/111054638",
+      "model": "female",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/111054638",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    },
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/121849811",
+      "model": "male",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/121849811",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    }
+  ],
+  "import-dead-bug-bodyweight": [
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/111109110",
+      "model": "female",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/111109110",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    },
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/121850313",
+      "model": "male",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/121850313",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    }
+  ],
+  "import-dumbbell-floor-press-dumbbell": [
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/111114454",
+      "model": "female",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/111114454",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    },
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/121851279",
+      "model": "male",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/121851279",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    }
+  ],
+  "import-face-pull-cable": [
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/111126229",
+      "model": "female",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/111126229",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    },
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/121852160",
+      "model": "male",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/121852160",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    }
+  ],
+  "import-inchworm-bodyweight": [
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/111242695",
+      "model": "female",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/111242695",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    },
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/121949481",
+      "model": "male",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/121949481",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    }
+  ],
+  "import-inverted-row-other": [
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/111241988",
+      "model": "female",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/111241988",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    },
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/121951974",
+      "model": "male",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/121951974",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    }
+  ],
+  "import-pallof-press-cable": [
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/111469204",
+      "model": "female",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/111469204",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    },
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/122354416",
+      "model": "male",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/122354416",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    }
+  ],
+  "import-plank-bodyweight": [
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/111471004",
+      "model": "female",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/111471004",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    },
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/122355869",
+      "model": "male",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/122355869",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    }
+  ],
+  "import-reverse-crunch-bodyweight": [
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/111481752",
+      "model": "female",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/111481752",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    },
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/122683376",
+      "model": "male",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/122683376",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    }
+  ],
+  "import-seated-dumbbell-curl-dumbbell": [
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/111522885",
+      "model": "female",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/111522885",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    },
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/122797098",
+      "model": "male",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/122797098",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    }
+  ],
+  "import-single-leg-glute-bridge-bodyweight": [
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/111546505",
+      "model": "female",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/111546505",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    },
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/123358572",
+      "model": "male",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/123358572",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    }
+  ],
+  "import-trap-bar-deadlift-other": [
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/112072003",
+      "model": "female",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/112072003",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    },
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/124064396",
+      "model": "male",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/124064396",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    }
+  ],
+  "import-band-assisted-pull-up-band": [
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/111033880",
+      "model": "female",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/111033880",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    },
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/121824709",
+      "model": "male",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/121824709",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    }
+  ],
+  "import-barbell-front-squat-barbell": [
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/111043107",
+      "model": "female",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/111043107",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    },
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/121834068",
+      "model": "male",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/121834068",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    }
+  ],
+  "import-burpee-bodyweight": [
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/111052882",
+      "model": "female",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/111052882",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    },
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/121837274",
+      "model": "male",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/121837274",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    }
+  ],
+  "import-side-plank-bodyweight": [
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/111522888",
+      "model": "female",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/111522888",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    },
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/122797100",
+      "model": "male",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/122797100",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    }
+  ]
 }

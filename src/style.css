@@ -67,3 +67,8 @@ progress { accent-color: #ffaf83; }
 .form-photo { width: 100%; max-height: 42dvh; object-fit: contain; border-radius: 13px; background: #eeebf1; }
 
 .form-gif { display: block; width: 100%; height: min(300px, 44dvh); object-fit: contain; border-radius: 13px; background: #f6f5fa; }
+
+.library-input { display:block; width:100%; min-width:0; padding:9px 11px; border:1px solid #d9d5e5; border-radius:9px; background:#fff; color:#211d38; font-size:.85rem; font-weight:550; }
+.library-input:focus-visible { outline:2px solid #754bdf; outline-offset:2px; }
+.muscle-empty { display:grid; place-items:center; min-height:56px; color:var(--accent); }
+.embed-frame { display:block; width:100%; aspect-ratio:16/9; border:0; border-radius:13px; background:#141427; }

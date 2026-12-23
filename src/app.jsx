@@ -1,15 +1,16 @@
 import React, {useEffect, useRef, useState} from 'react';
 import {createRoot} from 'react-dom/client';
-import {catalog} from './catalog.js';
+import {libraryGroups as catalog, libraryMoves, equipmentLabels, muscleLabels, categoryLabels, searchable, getCoaching} from './library.js';
 import {anatomy} from './legacy.js';
 import {formDetails} from './form.js';
-import mediaCatalog from './exercise-media.json';
+import {Credit, ExerciseMedia, sourcesFor} from './media.jsx';
 import photoSources from './photo-sources.json';
 import './style.css';
 
 const types = {all:'Hamısı', machine:'Aparat', free:'Sərbəst çəki'};
 const groupColors = ['peach','blue','lavender','mint','amber','rose'];
-const moves = new Map(catalog.flatMap(group => group.moves.map(move => [move.id, {...move, zone:group.zone}])));
+const moves = new Map(libraryMoves.map(move => [move.id,move]));
+const pageSize = 18;
 const icons = {
   logo:'M3 10v4m4-8v12m10-12v12m4-8v4M7 12h10',
   library:'M4 5h6v6H4z M14 5h6v6h-6z M4 15h6v6H4z M14 15h6v6h-6z',
@@ -42,52 +43,60 @@ function useSaved(key, initial) {
 function Illustration({html, className = ''}) {
   return <div className={className} aria-hidden="true" dangerouslySetInnerHTML={{__html:html}}/>;
 }
-function ExerciseMedia({move}) {
-  const media = mediaCatalog[move.id];
-  const [mode,setMode] = useState(media?.video ? 'video' : media?.recording ? 'recording' : 'gif');
-  const [unavailable,setUnavailable] = useState(false);
-  const video = useRef(null);
-  const [speed,setSpeed] = useState(1);
-  const poster = exercisePhoto(move.id);
-  const showVideo = mode === 'video' && media?.video;
-  const source = media?.[mode]?.url;
-  const fromRecordingSource = mode !== 'gif';
-  const formats = [['video','Real video'],['recording','Real çəkiliş · GIF'],['gif','Animasiya · GIF']].filter(([key]) => media?.[key]);
-
-  function selectMode(next) {
-    if (next === mode) return;
-    setMode(next);
-    setUnavailable(false);
-    setSpeed(1);
-  }
-
-  return <section className="mt-4" aria-label="Hərəkətin nümayişi">
-    {formats.length > 1
-      ? <div className="mb-2 flex flex-wrap gap-2" role="group" aria-label="Nümayiş formatı">
-        {formats.map(([key,label]) => <button key={key} className="filter" aria-pressed={mode===key} onClick={() => selectMode(key)}>{label}</button>)}
-      </div>
-      : formats.length === 1 && <h3 className="mb-2 text-sm font-extrabold">{formats[0][1]}</h3>}
-    {source && !unavailable
-      ? showVideo
-        ? <video key={source} ref={video} className="demo-video" src={source} poster={poster} controls playsInline loop muted preload="metadata" onError={() => setUnavailable(true)} aria-label={move.name + ' — real video'}/>
-        : <img src={source} className="form-gif" alt={move.name + ' — GIF animasiya'} onError={() => setUnavailable(true)}/>
-      : <img src={poster} className="form-photo" alt={move.name + ' — icra görünüşü'}/>}
-    {source && <div className="mt-2 flex flex-wrap items-center justify-between gap-2">
-      {showVideo && !unavailable && <div className="flex gap-2" role="group" aria-label="Oxutma sürəti">
-        {[0.5,1].map(rate => <button key={rate} className="filter" aria-pressed={speed===rate} onClick={() => {video.current.playbackRate = rate; setSpeed(rate);}}>{rate===0.5?'0,5× Yavaş':'1× Normal'}</button>)}
-      </div>}
-      <a className="text-xs text-muted underline" href={fromRecordingSource ? 'https://github.com/luisaraujoc/free-exercise-db-api' : 'https://ascendapi.com'} target="_blank" rel="noreferrer">{fromRecordingSource ? 'Free Exercise DB with Videos' : 'ExerciseDB · AscendAPI'}</a>
-    </div>}
-    {unavailable
-      ? <p className="mt-2 text-sm text-muted">Nümayiş yüklənmədi. <a className="underline" href={source} target="_blank" rel="noreferrer">Mənbədə aç</a></p>
-      : !source && <p className="mt-2 text-sm text-muted">Bu variant üçün seçilmiş mənbələrdə uyğun video və ya GIF tapılmayıb.</p>}
-    {(!source || unavailable) && photoSources[move.id] && <a className="mt-2 block text-xs text-muted underline" href={photoSources[move.id]} target="_blank" rel="noreferrer">Foto mənbəyi</a>}
-  </section>;
+function Photo({move}) {
+  const [broken,setBroken]=useState(false);
+  return move.photo && !broken
+    ? <img src={move.photo} alt="" loading="lazy" onError={()=>setBroken(true)}/>
+    : <Icon name={move.type} size={32}/>;
 }
 
-function ExerciseModal({move, selected, onToggle, onClose}) {
+function Coaching({move, position}) {
+  const [source,setSource]=useState(null);
+  const [unavailable,setUnavailable]=useState(false);
+  const [showOriginal,setShowOriginal]=useState(false);
+  const hasOriginal=move.coachingBucket!==undefined;
+  const needsOriginal=hasOriginal && (showOriginal || (!move.coachingAz&&!move.steps.length));
+  useEffect(()=>{
+    if(!needsOriginal) return;
+    let current=true;
+    getCoaching(move).then(value=>{if(current)setSource(value);}).catch(()=>{if(current)setUnavailable(true);});
+    return ()=>{current=false;};
+  },[move,needsOriginal]);
+  const az=move.coachingAz;
+  return <>
+    {position && <div className="mt-3 rounded-xl bg-[#ffefe4] p-3 text-sm leading-relaxed">
+      <h3 className="font-extrabold">Tutuş və bədən mövqeyi</h3>{position}
+    </div>}
+    {move.steps.length>0 && <ol className="my-4 grid gap-2">
+      {move.steps.map((step,index) => <li key={step} className="flex gap-3 rounded-xl bg-[#f6f5fa] p-3 text-sm leading-relaxed">
+        <span className="step">{index+1}</span><div><strong className="block">{['Hazırlıq','Hərəkət','Nəzarət'][index]}</strong>{step}</div>
+      </li>)}
+    </ol>}
+    {az && <section className="my-4 rounded-xl bg-[#f6f5fa] p-3 text-sm leading-relaxed">
+      <h3 className="font-extrabold">İcra qaydaları</h3><ol className="list-decimal pl-5">{az.steps.map(step=><li key={step}>{step}</li>)}</ol>
+      {az.breathing && <p className="mt-2"><strong>Nəfəs:</strong> {az.breathing}</p>}
+      {az.mistakes && <p className="mt-2"><strong>Yayğın səhvlər:</strong> {az.mistakes}</p>}
+      {az.safety && <p className="mt-2"><strong>Təhlükəsizlik:</strong> {az.safety}</p>}
+    </section>}
+    {hasOriginal && <details className="my-4 rounded-xl bg-[#f6f5fa] p-3 text-sm" open={!az&&!move.steps.length ? true : undefined} onToggle={event=>setShowOriginal(event.currentTarget.open)}>
+      <summary className="cursor-pointer font-bold">Mənbənin icra təlimatı · EN</summary>
+      {source ? <div lang="en" className="mt-2 leading-relaxed">
+        <ol className="list-decimal space-y-1 pl-5">{source.steps.map(step=><li key={step}>{step}</li>)}</ol>
+        {source.cues.length>0 && <p className="mt-2"><strong>Technique:</strong> {source.cues.join(' · ')}</p>}
+        {source.breathing && <p className="mt-2"><strong>Breathing:</strong> {source.breathing}</p>}
+        {source.mistakes.length>0 && <p className="mt-2"><strong>Common mistakes:</strong> {source.mistakes.join(' · ')}</p>}
+      </div> : <p className="mt-2 text-muted">{unavailable?'Təlimat yüklənmədi.':'Təlimat yüklənir.'}</p>}
+      <div className="mt-2"><Credit item={move.dataAttribution?.fitness}/></div>
+    </details>}
+    <p className="my-4 text-xs text-muted">Ağrı hiss etsən, hərəkəti dayandır. Çəkini və hərəkət məsafəsini nəzarətdə saxla.</p>
+  </>;
+}
+
+function ExerciseModal({move, selected, onToggle, onClose, override, onOverride}) {
   const panel = useRef(null);
-  const {muscles, position} = formDetails(move.id);
+  const details = formDetails(move.id);
+  const muscles = details?.muscles ?? move.primary.map(key=>muscleLabels[key]);
+  const photoCredit = move.dataAttribution?.photo ?? (photoSources[move.id] ? {name:'Free Exercise Dataset',url:photoSources[move.id],license:'Unlicense'} : null);
   useEffect(() => {
     const dialog = panel.current;
     dialog.showModal();
@@ -100,41 +109,36 @@ function ExerciseModal({move, selected, onToggle, onClose}) {
         <button className="icon-button" onClick={onClose} aria-label="Bağla" autoFocus><Icon name="close"/></button>
       </div>
       <h2 id="exercise-name" className="mt-4 text-3xl font-black tracking-tight">{move.name}</h2>
-      <div className="mt-2 flex items-center justify-between gap-3 text-sm text-muted"><span>{move.equipment}</span><span className="dose">3 × 12</span></div>
-      <ExerciseMedia move={move}/>
+      {move.name!==move.english && <p className="mt-1 text-sm text-muted" lang="en">{move.english}</p>}
+      <div className="mt-2 flex items-center justify-between gap-3 text-sm text-muted"><span>{move.equipment}</span>{move.category==='strength' && <span className="dose">3 × 12</span>}</div>
+      <ExerciseMedia move={move} override={override} onOverride={onOverride} photoCredit={photoCredit}/>
       <div className="mt-4 grid grid-cols-[74px_1fr] items-center gap-3 rounded-xl bg-[#f2efff] p-3">
-        <Illustration className="form-anatomy" html={anatomy(move.zone)}/>
+        {move.zone ? <Illustration className="form-anatomy" html={anatomy(move.zone)}/> : <Icon name="info" size={24}/>}
         <div>
           <h3 className="text-sm font-extrabold">Əsas işləyən əzələlər</h3>
           <ul className="mt-1 flex flex-wrap gap-1">{muscles.map(muscle => <li className="dose" key={muscle}>{muscle}</li>)}</ul>
+          {move.secondary.length>0 && <p className="mt-2 text-xs text-muted">Köməkçi: {move.secondary.map(key=>muscleLabels[key]).join(', ')}</p>}
         </div>
       </div>
-      <div className="mt-3 rounded-xl bg-[#ffefe4] p-3 text-sm leading-relaxed"><h3 className="font-extrabold">Tutuş və bədən mövqeyi</h3>{position}</div>
-      <ol className="my-5 grid gap-2">
-        {move.steps.map((step,index) => <li key={step} className="flex gap-3 rounded-xl bg-[#f6f5fa] p-3 text-sm leading-relaxed"><span className="step">{index+1}</span><div><strong className="block">{['Hazırlıq','Hərəkət','Nəzarət'][index]}</strong>{step}</div></li>)}
-      </ol>
+      <Coaching move={move} position={details?.position}/>
       <button className="primary w-full justify-center" onClick={() => onToggle(move.id)}><Icon name={selected?'check':'plus'}/>{selected?'Plana əlavə edilib · çıxar':'Məşqimə əlavə et'}</button>
     </div>
   </dialog>;
 }
 
-function exercisePhoto(id) {
-  return '/exercises/' + id + '.webp';
-}
-
-function ExerciseCard({move, selected, open, toggle}) {
-  const media = mediaCatalog[move.id];
-  const mediaLabel = [media?.video && 'Video', (media?.gif || media?.recording) && 'GIF'].filter(Boolean).join(' · ');
+function ExerciseCard({move, selected, open, toggle, override}) {
+  const media = sourcesFor(move.id,override);
+  const mediaLabel = [media.some(asset=>asset.kind!=='gif') && 'Video', media.some(asset=>asset.kind==='gif') && 'GIF'].filter(Boolean).join(' · ');
   return <article className="exercise-card">
     <div className="flex items-start gap-3">
       <button type="button" className="exercise-photo" onClick={open} aria-label={move.name + ' — şəklə və icraya bax'}>
-        <img src={exercisePhoto(move.id)} alt="" loading="lazy"/>
+        <Photo move={move}/>
       </button>
       <div className="min-w-0 pt-0.5">
         <h3 className="text-lg leading-tight font-extrabold">{move.name}</h3>
         <p className="mt-1 text-sm text-muted">{move.equipment}</p>
         <div className="mt-2 flex flex-wrap items-center gap-2">
-          <span className="dose">3 × 12</span>
+          <span className="dose">{move.category==='strength' ? '3 × 12' : categoryLabels[move.category]}</span>
           {mediaLabel && <span className="text-xs font-bold text-muted">▶ {mediaLabel}</span>}
         </div>
       </div>
@@ -152,11 +156,41 @@ function App() {
   const [filter,setFilter] = useState('all');
   const [page,setPage] = useState('catalog');
   const [active,setActive] = useState(null);
+  const [query,setQuery] = useState('');
+  const [equipment,setEquipment] = useState('');
+  const [muscle,setMuscle] = useState('');
+  const [category,setCategory] = useState('');
+  const [demo,setDemo] = useState('');
+  const [offset,setOffset] = useState(0);
+  const [overrides,setOverrides] = useSaved('azerhoca-media-picks',{});
+
   const [plan,setPlan] = useSaved('azerhoca-plan',[]);
   const [sets,setSets] = useSaved('azerhoca-sets',{});
   const catalogHeading = useRef(null);
   const group = catalog[groupIndex];
-  const exercises = group.moves.filter(move => filter==='all' || filter===move.type);
+  const terms = searchable(query.trim()).split(/\s+/).filter(Boolean);
+  const global = terms.length>0 || Boolean(equipment||muscle||category||demo);
+  const exercises = (global ? libraryMoves : group.moves).filter(move => {
+    if (filter!=='all' && move.type!==filter) return false;
+    if (equipment && move.equipmentKey!==equipment) return false;
+    if (muscle && !move.primary.includes(muscle) && !move.secondary.includes(muscle)) return false;
+    if (category && move.category!==category) return false;
+    if (demo && !sourcesFor(move.id,overrides[move.id]).some(media=>demo==='video'?media.kind!=='gif':media.kind==='gif')) return false;
+    const text = searchable([move.name,move.english,move.equipment,...(move.aliases??[])].join(' '));
+    return terms.every(term=>text.includes(term));
+  });
+  if (terms.length) {
+    const exact = move => [move.name,move.english].some(name=>searchable(name)===terms.join(' '));
+    exercises.sort((a,b)=>Number(exact(b))-Number(exact(a)));
+  }
+  const visible = exercises.slice(offset,offset+pageSize);
+  function resetFilters() {
+    setQuery('');setEquipment('');setMuscle('');setCategory('');setDemo('');setOffset(0);
+  }
+  function changeFilter(setter,value) {
+    setter(value);setOffset(0);
+  }
+
   const planned = plan.map(id => moves.get(id)).filter(Boolean);
   const complete = planned.reduce((total,move) => total+(sets[move.id]?.length ?? 0),0);
 
@@ -165,6 +199,7 @@ function App() {
       const index = catalog.findIndex(item => '#' + item.id === location.hash);
       setGroupIndex(Math.max(0,index));
       setFilter('all');
+      resetFilters();
     }
     window.addEventListener('hashchange', onHash);
     return () => window.removeEventListener('hashchange', onHash);
@@ -172,6 +207,7 @@ function App() {
   function chooseGroup(index) {
     setGroupIndex(index);
     setFilter('all');
+    resetFilters();
     history.replaceState(null,'','#'+catalog[index].id);
     catalogHeading.current?.scrollIntoView({behavior:'smooth',block:'start'});
   }
@@ -218,14 +254,14 @@ function App() {
             <h1 className="max-w-[10ch] text-[clamp(2.4rem,7vw,4.8rem)] leading-[.94] font-black tracking-[-.075em]">Hansı əzələni işləyirsən?</h1>
             <p className="mt-4 max-w-[31ch] text-sm text-[#e0ddeb] sm:text-base">Əzələni seç, zalındakı avadanlığa uyğun məşqini yığ.</p>
           </div>
-          <Illustration className={'hero-body '+groupColors[groupIndex]} html={anatomy(group.zone)}/>
+          <Illustration className={'hero-body '+groupColors[groupIndex % groupColors.length]} html={anatomy(group.zone || 'back')}/>
         </section>
 
         <section className="mt-7" aria-labelledby="muscles-heading">
           <h2 id="muscles-heading" className="section-title mb-3">Əzələ qrupları</h2>
           <div className="grid grid-cols-3 gap-2 sm:grid-cols-6 sm:gap-3">
-            {catalog.map((item,index) => <button key={item.id} className={'muscle '+groupColors[index]} aria-pressed={groupIndex===index} onClick={() => chooseGroup(index)}>
-              <Illustration className="muscle-body" html={anatomy(item.zone)}/>
+            {catalog.map((item,index) => <button key={item.id} className={'muscle '+groupColors[index % groupColors.length]} aria-pressed={groupIndex===index} onClick={() => chooseGroup(index)}>
+              {item.zone ? <Illustration className="muscle-body" html={anatomy(item.zone)}/> : <span className="muscle-empty"><Icon name="logo" size={24}/></span>}
               <strong>{item.name}</strong>
             </button>)}
           </div>
@@ -233,15 +269,41 @@ function App() {
 
         <section className="mt-8 scroll-mt-5" ref={catalogHeading} aria-labelledby="moves-heading">
           <div className="flex items-end justify-between gap-3">
-            <h2 id="moves-heading" className="section-title">{group.name} hərəkətləri</h2>
+            <h2 id="moves-heading" className="section-title">{global?'Axtarış nəticələri':group.name+' hərəkətləri'}</h2>
             <span className="shrink-0 text-sm font-semibold text-muted" role="status">{exercises.length} hərəkət</span>
           </div>
+          <div className="mt-4 flex items-center gap-2">
+            <input className="library-input" type="search" aria-label="Hərəkət axtar" placeholder="Hərəkət axtar · AZ / EN" value={query} onChange={e=>changeFilter(setQuery,e.target.value)}/>
+            {global && <button className="filter shrink-0" onClick={resetFilters}>Təmizlə</button>}
+          </div>
+          <details className="mt-3 rounded-xl border border-[#dedce8] bg-white p-3 text-sm">
+            <summary className="cursor-pointer font-bold">Ətraflı filtrlər</summary>
+            <div className="mt-3 grid grid-cols-2 gap-2 md:grid-cols-4">
+              {[
+                ['Avadanlıq',equipment,setEquipment,equipmentLabels],
+                ['Əzələ',muscle,setMuscle,muscleLabels],
+                ['Məşq növü',category,setCategory,categoryLabels],
+                ['Nümayiş',demo,setDemo,{video:'Real video',gif:'GIF'}],
+              ].map(([label,value,setter,options])=><label key={label} className="font-medium">{label}
+                <select className="library-input mt-1" value={value} onChange={e=>changeFilter(setter,e.target.value)}>
+                  <option value="">Hamısı</option>
+                  {Object.entries(options).map(([key,name])=><option key={key} value={key}>{name}</option>)}
+                </select>
+              </label>)}
+            </div>
+          </details>
           <div className="my-4 flex flex-wrap gap-2" aria-label="Avadanlıq filtri">
-            {Object.entries(types).map(([key,label]) => <button className="filter" key={key} aria-pressed={filter===key} onClick={() => setFilter(key)}>{key!=='all' && <Icon name={key} size={16}/>} {label}</button>)}
+            {Object.entries(types).map(([key,label]) => <button className="filter" key={key} aria-pressed={filter===key} onClick={() => changeFilter(setFilter,key)}>{key!=='all' && <Icon name={key} size={16}/>} {label}</button>)}
           </div>
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {exercises.map(move => <ExerciseCard key={move.id} move={move} selected={plan.includes(move.id)} open={() => setActive(moves.get(move.id))} toggle={() => togglePlan(move.id)}/>)}
+            {visible.map(move => <ExerciseCard key={move.id} move={move} override={overrides[move.id]} selected={plan.includes(move.id)} open={() => setActive(move)} toggle={() => togglePlan(move.id)}/>)}
           </div>
+          {!visible.length && <p className="my-4 text-sm text-muted">Bu seçimə uyğun hərəkət tapılmadı.</p>}
+          {exercises.length>pageSize && <nav className="mt-4 flex items-center justify-between gap-2" aria-label="Nəticə səhifələri">
+            <button className="filter" disabled={!offset} onClick={()=>{setOffset(offset-pageSize);catalogHeading.current.scrollIntoView();}}>Əvvəlki</button>
+            <span className="text-sm text-muted">{Math.floor(offset/pageSize)+1} / {Math.ceil(exercises.length/pageSize)}</span>
+            <button className="filter" disabled={offset+pageSize>=exercises.length} onClick={()=>{setOffset(offset+pageSize);catalogHeading.current.scrollIntoView();}}>Növbəti</button>
+          </nav>}
         </section>
       </> : <section className="mx-auto max-w-[720px]">
         <div className="hero plan-hero">
@@ -264,7 +326,7 @@ function App() {
                 </div>
               </div>
               <div className="mt-4 grid grid-cols-3 gap-2" aria-label="Setlər">
-                {[1,2,3].map(number => <button className="set-button" key={number} aria-pressed={sets[move.id]?.includes(number) ?? false} onClick={() => toggleSet(move.id,number)}>{number}. set <small>12 təkrar</small></button>)}
+                {[1,2,3].map(number => <button className="set-button" key={number} aria-pressed={sets[move.id]?.includes(number) ?? false} onClick={() => toggleSet(move.id,number)}>{number}. set <small>{move.category==='strength'?'12 təkrar':'Tamamla'}</small></button>)}
               </div>
               <button className="detail-link mt-3 self-start" onClick={() => setActive(move)}>İcraya bax <Icon name="arrow" size={16}/></button>
             </li>)}
@@ -276,7 +338,7 @@ function App() {
         <p className="mt-2 text-xs">Bəzi önizləmə fotoları: <a className="underline" href="https://wger.de/" target="_blank" rel="noreferrer">wger · Goulart</a> · <a className="underline" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a></p>
       </footer>
     </main>
-    {active && <ExerciseModal key={active.id} move={active} selected={plan.includes(active.id)} onToggle={togglePlan} onClose={() => setActive(null)}/>}
+    {active && <ExerciseModal key={active.id} move={active} selected={plan.includes(active.id)} onToggle={togglePlan} override={overrides[active.id]} onOverride={value=>setOverrides(previous=>({...previous,[active.id]:value}))} onClose={() => setActive(null)}/>}
   </>;
 }
 createRoot(document.getElementById('root')).render(<App/>);

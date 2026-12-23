@@ -1,0 +1,406 @@
+[
+  {
+    "id": "commons-kettlebell-farmer-walk",
+    "english": "Kettlebell Farmer Walk",
+    "name": "Girya ilə yüklü yeriş",
+    "nameAz": "Girya ilə yüklü yeriş",
+    "equipmentKey": "kettlebell",
+    "category": "strength",
+    "group": "full",
+    "primary": [
+      "forearms",
+      "full"
+    ],
+    "secondary": [
+      "traps",
+      "abs"
+    ],
+    "photo": null,
+    "aliases": [],
+    "coachingAz": {
+      "steps": [
+        "Hər əlinə bir girya al və qollarını yanlarında saxla.",
+        "Qabırğaları çanağın üstündə saxlayıb düz və qısa addımlarla get.",
+        "Tempə nəzarət et. Giryaları yerə qoyanda beldən yox, omba və dizdən bükül."
+      ]
+    },
+    "coaching": null,
+    "attribution": {
+      "fitness": {
+        "name": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Kettlebell_Farmer_Walks.webm",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "author": "Taco Fleur"
+      },
+      "photo": null
+    }
+  },
+  {
+    "id": "edb-01qpYSe",
+    "english": "upward facing dog",
+    "name": "Yuxarı baxan it duruşu",
+    "nameAz": "Yuxarı baxan it duruşu",
+    "equipmentKey": "bodyweight",
+    "category": "mobility",
+    "group": "mobility",
+    "primary": [
+      "back"
+    ],
+    "secondary": [
+      "chest",
+      "shoulders"
+    ],
+    "photo": null,
+    "aliases": [],
+    "coachingAz": {
+      "steps": [
+        "Üzüaşağı uzan və ovucları qabırğaların yanına qoy.",
+        "Qollarını açıb sinəni qaldır, çiyinləri qulaqlardan uzaqda saxla.",
+        "Belində sıxılma hiss etsən, qalxma məsafəsini azalt."
+      ]
+    },
+    "coaching": {
+      "steps": [
+        "Step:1 Position yourself face down on the floor with your legs extended behind you.",
+        "Step:2 Set your hands on the floor next to your lower ribs, fingers pointing forward.",
+        "Step:3 Settle into the starting position and take an easy breath before moving deeper.",
+        "Step:4 Ease toward the stretch until you feel mild tension; keep breathing and avoid bouncing.",
+        "Step:5 Stay in a mild stretch rather than pulling farther with momentum.",
+        "Step:6 Hold the position with steady breathing, then release gently; repeat on the other side if needed."
+      ],
+      "cues": [],
+      "mistakes": [],
+      "breathing": null
+    },
+    "attribution": {
+      "fitness": {
+        "name": "ExerciseDB · AscendAPI",
+        "url": "https://oss.exercisedb.dev/docs",
+        "license": "Şəxsi və qeyri-kommersiya istifadəsi",
+        "author": "AscendAPI"
+      },
+      "photo": null
+    }
+  },
+  {
+    "id": "edb-0jp9Rlz",
+    "english": "Single-Leg Floor Calf Raise",
+    "name": "Yerdə təkayaqlı baldır qaldırma",
+    "nameAz": "Yerdə təkayaqlı baldır qaldırma",
+    "equipmentKey": "bodyweight",
+    "category": "strength",
+    "group": "legs",
+    "primary": [
+      "calves"
+    ],
+    "secondary": [],
+    "photo": null,
+    "aliases": [],
+    "coachingAz": {
+      "steps": [
+        "Tarazlıq üçün sabit dayağa yüngül toxun.",
+        "Bir ayaq üstündə dabanı qaldır, ayaq biləyini düz saxla.",
+        "Dabanı yavaş endir və tərəfi dəyiş."
+      ]
+    },
+    "coaching": {
+      "steps": [
+        "Step:1 Stand and set your feet about hip width and place your hands on a wall or sturdy object for balance.",
+        "Step:2 Before moving, lift one foot off the ground and balance on the other foot.",
+        "Step:3 Let the ankles move freely while the rest of the body stays quiet.",
+        "Step:4 Rise through the balls of your feet, lifting the heels as high as you can without rocking.",
+        "Step:5 Keep the pelvis level as the supporting leg does the work.",
+        "Step:6 Lower the heels at a measured pace before rising again; switch sides when the set calls for it."
+      ],
+      "cues": [],
+      "mistakes": [],
+      "breathing": null
+    },
+    "attribution": {
+      "fitness": {
+        "name": "ExerciseDB · AscendAPI",
+        "url": "https://oss.exercisedb.dev/docs",
+        "license": "Şəxsi və qeyri-kommersiya istifadəsi",
+        "author": "AscendAPI"
+      },
+      "photo": null
+    }
+  },
+  {
+    "id": "edb-0JtKWum",
+    "english": "dumbbell burpee",
+    "name": "Qantellə burpi",
+    "nameAz": "Qantellə burpi",
+    "equipmentKey": "dumbbell",
+    "category": "power",
+    "group": "full",
+    "primary": [
+      "full"
+    ],
+    "secondary": [
+      "quadriceps",
+      "abs"
+    ],
+    "photo": null,
+    "aliases": [],
+    "coachingAz": {
+      "steps": [
+        "Yerə qoyulmuş, yuvarlanmayan qantelləri tut və ombanı bük.",
+        "Ayaqları arxaya apar, gövdəni plankda sabit saxla.",
+        "Ayaqları geri gətir və qantellərlə kontrollu qalx."
+      ]
+    },
+    "coaching": {
+      "steps": [
+        "Step:1 Begin in a standing position with your feet about shoulder width and a dumbbell in each hand.",
+        "Step:2 Before moving, lower your body into a squat position, placing the dumbbells on the ground in front of you.",
+        "Step:3 Start at a pace that lets the feet and arms move in sync.",
+        "Step:4 Move at a repeatable pace, keeping the motion smooth and your breathing steady.",
+        "Step:5 Keep the pattern repeatable as speed increases.",
+        "Step:6 Keep the rhythm for the planned interval, slowing if your form starts to slip."
+      ],
+      "cues": [],
+      "mistakes": [],
+      "breathing": null
+    },
+    "attribution": {
+      "fitness": {
+        "name": "ExerciseDB · AscendAPI",
+        "url": "https://oss.exercisedb.dev/docs",
+        "license": "Şəxsi və qeyri-kommersiya istifadəsi",
+        "author": "AscendAPI"
+      },
+      "photo": null
+    }
+  },
+  {
+    "id": "edb-0S75mYG",
+    "english": "Smith Seated Single-Leg Calf Raise",
+    "name": "Smith aparatında oturaq təkayaqlı baldır qaldırma",
+    "nameAz": "Smith aparatında oturaq təkayaqlı baldır qaldırma",
+    "equipmentKey": "smith",
+    "category": "strength",
+    "group": "legs",
+    "primary": [
+      "calves"
+    ],
+    "secondary": [],
+    "photo": null,
+    "aliases": [],
+    "coachingAz": {
+      "steps": [
+        "Skamyada otur, pəncənin ön hissəsini möhkəm dayaq üzərinə qoy.",
+        "Yastıqlı çubuğu budun üzərinə təhlükəsiz yerləşdir.",
+        "Dabanı yavaş qaldırıb endir və tərəfi dəyiş."
+      ]
+    },
+    "coaching": {
+      "steps": [
+        "Step:1 Take a seat on the machine with your back against the pad and your feet on the footrest.",
+        "Step:2 Set one leg on the footrest and keep the other leg off the footrest.",
+        "Step:3 Let the ankles move freely while the rest of the body stays quiet.",
+        "Step:4 Rise through the balls of your feet, lifting the heels as high as you can without rocking.",
+        "Step:5 Keep the pelvis level as the supporting leg does the work.",
+        "Step:6 Lower the heels at a measured pace before rising again; switch sides when the set calls for it."
+      ],
+      "cues": [],
+      "mistakes": [],
+      "breathing": null
+    },
+    "attribution": {
+      "fitness": {
+        "name": "ExerciseDB · AscendAPI",
+        "url": "https://oss.exercisedb.dev/docs",
+        "license": "Şəxsi və qeyri-kommersiya istifadəsi",
+        "author": "AscendAPI"
+      },
+      "photo": null
+    }
+  },
+  {
+    "id": "edb-0V2YQjW",
+    "english": "Pull-Up (Neutral Grip)",
+    "name": "Neytral tutuşla turnikdə dartınma",
+    "nameAz": "Neytral tutuşla turnikdə dartınma",
+    "equipmentKey": "bodyweight",
+    "category": "strength",
+    "group": "back",
+    "primary": [
+      "back"
+    ],
+    "secondary": [
+      "biceps"
+    ],
+    "photo": null,
+    "aliases": [],
+    "coachingAz": {
+      "steps": [
+        "Ovuc içləri üz-üzə baxan tutacaqlardan asıl.",
+        "Gövdəni sabit saxlayaraq dirsəkləri aşağı çək və qalx.",
+        "Yellənmədən kontrollu aşağı en."
+      ]
+    },
+    "coaching": {
+      "steps": [
+        "Step:1 Suspend yourself from a pull-up bar with a neutral grip (palms facing each other) and your arms straight.",
+        "Step:2 Brace your trunk and draw your shoulder blades toward each other.",
+        "Step:3 Begin from a controlled hang with the shoulders active rather than slack.",
+        "Step:4 Pull your elbows down and bring your upper chest toward the bar without kicking your legs.",
+        "Step:5 Avoid swinging the legs to clear the bar.",
+        "Step:6 Lower to long arms without dropping suddenly from the top."
+      ],
+      "cues": [],
+      "mistakes": [],
+      "breathing": null
+    },
+    "attribution": {
+      "fitness": {
+        "name": "ExerciseDB · AscendAPI",
+        "url": "https://oss.exercisedb.dev/docs",
+        "license": "Şəxsi və qeyri-kommersiya istifadəsi",
+        "author": "AscendAPI"
+      },
+      "photo": null
+    }
+  },
+  {
+    "id": "edb-0xDpB4L",
+    "english": "Band Seated Hip Abduction",
+    "name": "Oturaq rezin lentlə dizləri yana açma",
+    "nameAz": "Oturaq rezin lentlə dizləri yana açma",
+    "equipmentKey": "band",
+    "category": "strength",
+    "group": "glutes",
+    "primary": [
+      "glutes",
+      "abductors"
+    ],
+    "secondary": [],
+    "photo": null,
+    "aliases": [],
+    "coachingAz": {
+      "steps": [
+        "Lenti dizlərin üst hissəsinə tax və skamyada otur.",
+        "Ayaqları yerə bas, dizləri lentə qarşı yana aç.",
+        "Dizləri yavaşlıqla başlanğıca qaytar."
+      ]
+    },
+    "coaching": {
+      "steps": [
+        "Step:1 Take a seat on a chair or bench with your back straight and feet planted.",
+        "Step:2 Loop the resistance band around your thighs, just above your knees.",
+        "Step:3 Square the pelvis before moving the working leg.",
+        "Step:4 Open the knees or legs against resistance without shifting your torso.",
+        "Step:5 Control the band on the way back instead of letting it snap you into position.",
+        "Step:6 Return along the same path at a controlled pace."
+      ],
+      "cues": [],
+      "mistakes": [],
+      "breathing": null
+    },
+    "attribution": {
+      "fitness": {
+        "name": "ExerciseDB · AscendAPI",
+        "url": "https://oss.exercisedb.dev/docs",
+        "license": "Şəxsi və qeyri-kommersiya istifadəsi",
+        "author": "AscendAPI"
+      },
+      "photo": null
+    }
+  },
+  {
+    "id": "edb-0Yz8WdV",
+    "english": "bear crawl",
+    "name": "Ayı yerişi",
+    "nameAz": "Ayı yerişi",
+    "equipmentKey": "bodyweight",
+    "category": "mobility",
+    "group": "mobility",
+    "primary": [
+      "full",
+      "abs"
+    ],
+    "secondary": [
+      "shoulders"
+    ],
+    "photo": null,
+    "aliases": [],
+    "coachingAz": {
+      "steps": [
+        "Əlləri çiyinlərin, dizləri ombanın altına qoy.",
+        "Dizləri yerdən azca qaldır. Əks əl və ayaqla kiçik addımlar at.",
+        "Kürəyi sabit saxla və ombanı sağa-sola çevirmə."
+      ]
+    },
+    "coaching": {
+      "steps": [
+        "Step:1 Get onto hands and knees with your hands directly under your shoulders and your knees directly under your hips.",
+        "Step:2 Before moving, lift your knees slightly off the ground, keeping your back flat and your core engaged.",
+        "Step:3 Start at a pace that lets the feet and arms move in sync.",
+        "Step:4 Move at a repeatable pace, keeping the motion smooth and your breathing steady.",
+        "Step:5 Keep the pattern repeatable as speed increases.",
+        "Step:6 Keep the rhythm for the planned interval, slowing if your form starts to slip."
+      ],
+      "cues": [],
+      "mistakes": [],
+      "breathing": null
+    },
+    "attribution": {
+      "fitness": {
+        "name": "ExerciseDB · AscendAPI",
+        "url": "https://oss.exercisedb.dev/docs",
+        "license": "Şəxsi və qeyri-kommersiya istifadəsi",
+        "author": "AscendAPI"
+      },
+      "photo": null
+    }
+  },
+  {
+    "id": "edb-10Z2DXU",
+    "english": "sled 45° leg press",
+    "name": "45 dərəcəli ayaq pressi",
+    "nameAz": "45 dərəcəli ayaq pressi",
+    "equipmentKey": "machine",
+    "category": "strength",
+    "group": "legs",
+    "primary": [
+      "quadriceps",
+      "glutes"
+    ],
+    "secondary": [
+      "hamstrings"
+    ],
+    "photo": null,
+    "aliases": [],
+    "coachingAz": {
+      "steps": [
+        "Kürəyini dayağa söykə, ayaqları platformada təxminən çiyin enində qoy.",
+        "Dizləri ayaq barmaqları istiqamətində bük, çanağı dayağın üstündə saxla.",
+        "Platformanı bütün ayaqla itələ, dizləri sərt kilidləmə."
+      ]
+    },
+    "coaching": {
+      "steps": [
+        "Step:1 Set the seat and footplate of the sled machine to a comfortable position.",
+        "Step:2 Take a seat on the sled machine with your back against the backrest and your feet about shoulder width on the footplate.",
+        "Step:3 Set your feet firmly on the plate and keep the hips against the seat.",
+        "Step:4 Bend the knees to bring the platform toward you, then press it away through the feet.",
+        "Step:5 Stop the descent before the hips lift from the seat.",
+        "Step:6 Bring the weight or body back to its starting position without rushing."
+      ],
+      "cues": [],
+      "mistakes": [],
+      "breathing": null
+    },
+    "attribution": {
+      "fitness": {
+        "name": "ExerciseDB · AscendAPI",
+        "url": "https://oss.exercisedb.dev/docs",
+        "license": "Şəxsi və qeyri-kommersiya istifadəsi",
+        "author": "AscendAPI"
+      },
+      "photo": null
+    }
+  }
+]
