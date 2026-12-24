@@ -812,5 +812,2656 @@
       "author": "Precision Nutrition",
       "license": "Rəsmi Vimeo embed"
     }
+  ],
+  "import-lever-seated-hip-adduction-machine": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/12/a79a9c84-d84f-4152-a8f1-8c524343f0c3.mp4",
+      "height": 1080,
+      "model": "male",
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/12/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "import-dumbbell-seated-preacher-curl-dumbbell": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/584/3008fe51-d759-4085-bcb3-bbb855423eed.mp4",
+      "height": 1080,
+      "model": "male",
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/584/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "import-sumo-deadlift-barbell": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/630/f5e3c55a-d660-446d-90ae-692b07cfaec0.mp4",
+      "height": 1080,
+      "model": "male",
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/630/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "import-smith-machine-squat-smith": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/1747/7af1d939-4e91-40ad-85f0-07cd809597c9.mp4",
+      "height": 1080,
+      "model": "male",
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/1747/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "import-lever-seated-hip-abduction-machine": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/1748/a98aa4e6-59be-44f0-83a6-f389e7395d8a.mp4",
+      "height": 1080,
+      "model": "male",
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/1748/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "import-dumbbell-flyes-dumbbell": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/238/8b5935a2-0cfb-4579-9e8f-40b6218d1d25.MP4",
+      "height": 1080,
+      "model": "male",
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/238/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "import-dumbbell-fly-dumbbell": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/238/8b5935a2-0cfb-4579-9e8f-40b6218d1d25.MP4",
+      "height": 1080,
+      "model": "male",
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/238/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "import-dumbbell-front-raise-dumbbell": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/256/c45375e3-e0a6-4d1b-ac0d-0364c97e399f.mp4",
+      "height": 1080,
+      "model": "male",
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/256/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "import-lever-lying-leg-curl-machine": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/365/61c8c988-2a61-4254-b992-52f68b822eff.mp4",
+      "height": 1080,
+      "model": "male",
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/365/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "import-sled-45-degree-wide-leg-press-machine": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/374/4f1ab810-83fd-44c7-9587-71b569781102.mp4",
+      "height": 1080,
+      "model": "male",
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/374/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "import-dumbbell-shrug-dumbbell": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/572/06aa0297-4619-45d5-bc25-90cce4979d1a.mp4",
+      "height": 1080,
+      "model": "male",
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/572/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "import-dumbbell-alternate-bicep-curl-dumbbell": [
+    {
+      "kind": "video",
+      "url": "https://wger.de/media/exercise-video/1192/83e33344-7543-4e0f-81b4-43990d38e7f3.mp4",
+      "height": 1080,
+      "model": "male",
+      "source": "wger",
+      "page": "https://wger.de/en/exercise/1192/view/",
+      "author": "Goulart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "import-one-arm-dumbbell-bench-press-dumbbell": [
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/122798055",
+      "model": "male",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/122798055",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    }
+  ],
+  "import-dumbbell-bent-over-row-dumbbell": [
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/121835944",
+      "model": "male",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/121835944",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    }
+  ],
+  "import-reverse-grip-pull-up-bodyweight": [
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/121849809",
+      "model": "male",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/121849809",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    }
+  ],
+  "import-pullups-bodyweight": [
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/122357901",
+      "model": "male",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/122357901",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    }
+  ],
+  "import-front-plank-bodyweight": [
+    {
+      "kind": "vimeo",
+      "url": "https://player.vimeo.com/video/122355869",
+      "model": "male",
+      "source": "Precision Nutrition",
+      "page": "https://vimeo.com/122355869",
+      "author": "Precision Nutrition",
+      "license": "Rəsmi Vimeo embed"
+    }
+  ],
+  "ayaq-2": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/yn8yg1r.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "ayaq-5": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/dPmaUaU.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "ciyin-3": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/v1qBec9.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "fly": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/v3xmPAR.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "qol-arxasi-0": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/BRImeP8.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "qol-qabagi-0": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/ye84CTU.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "qol-qabagi-3": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/6TG6x2w.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "qol-qabagi-4": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/ae9UoXQ.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-3-4-sit-up-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/2gPfomN.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-alternating-kettlebell-press-kettlebell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/5KLbZWx.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-alternating-kettlebell-row-kettlebell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/Ca76jUE.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-arnold-dumbbell-press-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/eOrFCnx.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-barbell-front-raise-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/b2Uoz54.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-barbell-hack-squat-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/5VCj6iH.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-barbell-incline-bench-press-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/3TZduzM.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-barbell-shrug-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/dG7tG5y.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-barbell-standing-back-wrist-curl-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/2qTvJAZ.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-bent-arm-barbell-pullover-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/cA9FuWG.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-bent-knee-hip-raise-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/196HJGw.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-bottoms-up-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/CI6baTY.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-butterfly-yoga-pose-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/bWlZvXh.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-cable-crossover-reverse-fly-cable": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/aqvSOQE.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-cable-incline-pushdown-cable": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/1PK5Uo3.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-calf-stretch-with-rope-band": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/1LVFcEn.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-clock-push-up-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/CMAxnsG.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-close-grip-dumbbell-press-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/7jGOBF3.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-close-grip-standing-barbell-curl-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/4dUn2iv.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-decline-crunch-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/9Ap7miY.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-decline-dumbbell-bench-press-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/DwhEmmE.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-double-kettlebell-alternating-hang-clean-kettlebell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/a4F9Oyc.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-arnold-press-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/eOrFCnx.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-clean-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/7Hg55JG.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-close-grip-press-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/7jGOBF3.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-incline-fly-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/ESOd5Pl.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-incline-hammer-curl-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/ByX0WxV.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-incline-shoulder-raise-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/6e2DcYX.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-lying-hammer-press-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/7gdLIXa.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-lying-rear-lateral-raise-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/53Ttlck.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-one-arm-shoulder-press-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/1TkiAFK.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-one-arm-upright-row-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/6cKQC5E.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-over-bench-wrist-curl-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/D1xYJAU.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-seated-kickback-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/en550rk.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-single-leg-calf-raise-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/1kB3Wmk.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-upright-row-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/ainizkb.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dynamic-chest-stretch-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/3uj0Ozg.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-frankenstein-squat-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/bdWcbaU.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-hanging-straight-leg-raise-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/4Ml7QFO.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-incline-dumbbell-flyes-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/ESOd5Pl.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-incline-push-up-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/B1EVP9F.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-incline-push-up-close-grip-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/1YB40kg.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-isometric-wipers-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/11wrviz.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-janda-sit-up-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/1GPHRyK.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-kettlebell-pistol-squat-kettlebell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/5bpPTHv.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-kettlebell-sumo-high-pull-kettlebell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/8ARQ9Hw.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-kettlebell-windmill-kettlebell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/9Tkqa9O.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-lower-back-curl-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/ANbbry2.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-medicine-ball-chest-pass-other": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/aDoFKrE.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-one-arm-kettlebell-snatch-kettlebell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/aXcUyKb.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-pelvic-tilt-into-bridge-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/D9qe7CM.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-preacher-hammer-dumbbell-curl-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/F1KxjBa.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-seated-barbell-twist-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/dFSNDOA.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-seated-close-grip-concentration-barbell-curl-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/1V1gj1u.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-seated-dumbbell-palms-up-wrist-curl-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/2dImyQ8.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-sit-up-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/Bn6TXyO.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-smith-incline-shoulder-raise-smith": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/ayAHcEm.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-snatch-pull-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/dG5Smob.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-standing-barbell-calf-raise-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/8ozhUIZ.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-standing-bent-over-one-arm-dumbbell-triceps-extension-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/CJwa0vD.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-standing-bent-over-two-arm-dumbbell-triceps-extension-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/3T12T87.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-standing-lateral-stretch-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/1jXLYEw.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-standing-one-arm-dumbbell-curl-over-incline-bench-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/BIb1tGo.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-standing-overhead-barbell-triceps-extension-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/dZl9Q27.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-standing-pelvic-tilt-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/cuKYxhu.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-tuck-crunch-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/BMMolZ3.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-two-arm-kettlebell-clean-kettlebell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/7Ba7bQ2.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-two-arm-kettlebell-military-press-kettlebell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/blBXysN.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-upright-cable-row-cable": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/cALKspW.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-wrist-circles-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/2zNKRUB.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-advanced-kettlebell-windmill-kettlebell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/Kal9cQQ.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-band-standing-crunch-band": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/Kzg30R7.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-band-straight-back-seated-row-band": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/Nu7jqFE.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-barbell-decline-bench-press-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/GrO65fd.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-barbell-drag-curl-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/IENzBdA.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-barbell-guillotine-bench-press-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/GXoaSgn.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-barbell-rear-delt-raise-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/Ln9iTbU.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-barbell-reverse-wrist-curl-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/LsZkfU6.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-barbell-rollout-from-bench-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/Gxg9lDc.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-barbell-seated-calf-raise-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/ipvgBnC.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-barbell-side-split-squat-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/HUEqZ1y.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-barbell-straight-leg-deadlift-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/hrVQWvE.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-cable-hip-adduction-cable": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/hBGWILP.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-cable-incline-triceps-extension-cable": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/Hx1WC8I.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-cable-lateral-raise-cable": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/goJ6ezq.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-cable-standing-crunch-cable": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/jpgqxiS.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-cable-twist-up-down-cable": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/fhZQPlV.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-cable-wrist-curl-cable": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/LrV4s90.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-calf-stretch-hands-against-wall-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/m0tCHqc.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-chin-ups-narrow-parallel-grip-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/G70mEAJ.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-crunch-hands-overhead-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/kjJ3VoQ.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-decline-barbell-bench-press-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/GrO65fd.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-decline-push-up-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/i5cEhka.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-double-kettlebell-push-press-kettlebell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/I4KkPdl.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-double-kettlebell-snatch-kettlebell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/M74kdvm.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-double-kettlebell-windmill-kettlebell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/OaE7CpD.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-concentration-curl-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/gvsWLQw.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-cross-body-hammer-curl-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/HDYiZcY.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-deadlift-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/nUwVh7b.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-fly-on-exercise-ball-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/Lt3iWnf.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-incline-fly-on-exercise-ball-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/HYe1ZqR.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-incline-shrug-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/JymLInS.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-lying-alternate-extension-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/NfP83rA.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-lying-leg-curl-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/FkBIE6a.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-lying-one-arm-rear-lateral-raise-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/KwFGiEP.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-lying-pronation-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/mym4hJo.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-lying-supination-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/M2Pm3zj.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-preacher-curl-over-exercise-ball-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/hwygydB.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-prone-incline-curl-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/mwpPcr1.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-seated-lateral-raise-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/hrrS0Ed.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-seated-one-leg-calf-raise-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/Ia7tumC.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-seated-triceps-extension-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/kont8Ut.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-side-bend-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/IpONWYv.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-single-leg-squat-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/H6ybluc.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-squat-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/HsvHqgf.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-elbow-to-knee-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/jvp6DiD.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-jackknife-sit-up-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/mbkgB44.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-kettlebell-figure-8-kettlebell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/L4ay0PW.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-kettlebell-hang-clean-kettlebell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/LHWF7us.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-kettlebell-turkish-get-up-squat-style-kettlebell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/Ha7SZ3y.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-kneeling-cable-triceps-extension-cable": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/KWdF2JI.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-kneeling-lat-stretch-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/f38OEuO.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-one-arm-kettlebell-row-kettlebell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/g9AsZ8P.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-one-arm-medicine-ball-slam-other": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/jCrtE9b.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-push-up-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/I4hDWkc.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-push-up-to-side-plank-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/KhHJ338.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-seated-dumbbell-inner-biceps-curl-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/KXyoEtA.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-seated-wide-angle-pose-sequence-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/HIgYKAB.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-side-lying-floor-stretch-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/jDOKRM5.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-single-arm-push-up-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/MUic5zN.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-smith-chair-squat-smith": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/Gu2rNJd.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-spine-stretch-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/JbC2iaV.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-squat-jerk-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/IMRsOCn.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-standing-palm-in-one-arm-dumbbell-press-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/ocYc6Db.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-star-jump-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/HtfCpfi.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-stiff-leg-barbell-good-morning-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/JrOHAZc.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-straight-arm-dumbbell-pullover-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/i8BdLTK.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-suspended-push-up-other": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/IaGQCrC.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-upper-back-stretch-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/GSDioYu.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-weighted-bench-dip-other": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/MU9HnE7.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-weighted-squat-other": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/JZuApnB.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-wide-grip-decline-barbell-pullover-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/Hj4FOCd.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-wide-grip-standing-barbell-curl-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/NdIb5Z1.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-alternate-heel-touchers-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/qaZVsGk.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-ankle-circles-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/uL9CsKm.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-band-kneeling-one-arm-pulldown-band": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/pmnrOp0.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-band-pull-through-band": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/VtTbiP3.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-band-standing-rear-delt-row-band": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/tc5dYrf.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-barbell-clean-and-press-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/SGY8Zui.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-barbell-full-squat-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/qXTaZnJ.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-barbell-rear-delt-row-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/S9zHIvU.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-barbell-wide-grip-upright-row-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/RgJDRR1.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-behind-head-chest-stretch-other": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/QoHIhPl.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-body-up-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/U6G2gk9.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-butt-ups-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/qcNN2FN.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-cable-lying-triceps-extension-cable": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/uxJcFUU.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-cable-preacher-curl-cable": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/P2lNrGL.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-cable-pulldown-cable": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/RVwzP10.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-cable-reverse-crunch-cable": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/RqOtqD7.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-cable-seated-high-row-v-bar-cable": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/pwt0pnM.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-cable-shoulder-press-cable": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/PzQanLE.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-cable-standing-lift-cable": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/qFpAkpP.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-cambered-bar-lying-row-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/R5swFnc.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-close-grip-chin-up-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/VnfUNW7.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-cocoons-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/SLKj2pX.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-cross-body-crunch-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/rbu5UUb.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-decline-dumbbell-triceps-extension-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/OTgkHwR.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-donkey-calf-raise-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/u5ESqzH.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-double-kettlebell-jerk-kettlebell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/tznL2Ad.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-bench-press-with-neutral-grip-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/pP8wP2P.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-incline-hammer-press-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/PG1kcIb.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-incline-rear-lateral-raise-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/vYk8lqw.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-incline-triceps-extension-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/OVIKwsd.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-lunge-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/RRWFUcw.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-lunges-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/RRWFUcw.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-one-arm-zottman-preacher-curl-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/sxY5Biu.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-seated-calf-raise-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/r29jP7S.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-seated-neutral-wrist-curl-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/uJmK7Z1.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-extended-range-one-arm-kettlebell-floor-press-kettlebell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/rseLfH3.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-flat-bench-leg-pull-in-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/OyoZ3Pu.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-flat-bench-lying-leg-raise-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/WhuFnR7.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-floor-crunch-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/TFqbd8t.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-flutter-kicks-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/UVo2Qs2.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-front-cable-raise-cable": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/u2X71Np.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-front-dumbbell-raise-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/Rr7S3yg.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-hanging-leg-hip-raise-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/VEcJRo2.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-kettlebell-arnold-press-kettlebell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/UM8mgyG.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-kettlebell-seesaw-press-kettlebell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/UDm6cGl.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-kneeling-jump-squat-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/UgDm3oy.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-landmine-180-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/QYysSLV.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-leg-up-hamstring-stretch-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/sU5BrfP.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-machine-triceps-extension-machine": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/Ser9eQp.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-oblique-crunches-on-the-floor-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/QUDd8WS.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-one-arm-kettlebell-clean-and-jerk-kettlebell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/vzAxBtt.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-one-arm-kettlebell-floor-press-kettlebell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/rg59QCH.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-one-arm-kettlebell-jerk-kettlebell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/S37C94C.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-one-arm-kettlebell-push-press-kettlebell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/osdXT3K.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-one-leg-barbell-squat-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/uKyN64F.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-otis-up-other": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/UVL20oz.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-overhead-cable-curl-cable": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/wDUqY2u.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-plyo-push-up-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/Snj1wSv.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-power-clean-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/SiWCcTN.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-pull-up-wide-grip-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/Qqi7bko.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-rear-decline-bridge-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/UpAlold.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-scapular-pull-up-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/uTBt1HV.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-seated-cable-row-wide-grip-cable": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/qcY50ZD.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-side-wrist-pull-stretch-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/UtmIqcI.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-standing-cable-lift-cable": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/qFpAkpP.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-standing-dumbbell-triceps-extension-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/PdmaD0N.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-standing-front-barbell-raise-over-head-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/S8mo30S.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-suspended-reverse-crunch-other": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/R1WYG5D.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-suspended-split-squat-other": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/QpXqiq8.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-tire-flip-other": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/oZjMu1t.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-upright-barbell-row-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/UDlhcO8.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-wide-grip-rear-pull-up-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/OYFhXVD.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-barbell-incline-shoulder-raise-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/xi0yckC.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-cable-kneeling-crunch-cable": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/WW95auq.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-cable-rear-delt-row-with-rope-cable": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/wqNPGCg.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-cable-rope-rear-delt-rows-cable": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/wqNPGCg.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-close-grip-push-up-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/x6KpKpq.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-decline-dumbbell-fly-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/xXm4nYq.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-decline-dumbbell-flyes-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/xXm4nYq.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-palm-rotational-bent-over-row-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/wt6rwjk.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-dumbbell-seated-front-raise-dumbbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/Ys97II0.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-front-barbell-squat-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/zG0zs85.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-hug-knees-to-chest-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/znP9SIh.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-incline-push-up-reverse-grip-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/XaaRnRn.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-kettlebell-thruster-kettlebell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/yWxMvB5.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-neck-side-stretch-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/x2chWLO.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-one-arm-against-wall-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/ZZTGMKh.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-one-arm-kettlebell-military-press-to-the-side-kettlebell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/yCvYdi7.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-rear-deltoid-stretch-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/xifhB5W.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-reverse-barbell-curl-barbell": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/xNrS20v.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-side-neck-stretch-bodyweight": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/x2chWLO.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-smith-seated-shoulder-press-smith": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/xUwnBMT.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
+  ],
+  "import-smith-single-leg-split-squat-smith": [
+    {
+      "kind": "gif",
+      "url": "https://static.exercisedb.dev/media/wWFspEi.gif",
+      "source": "ExerciseDB · AscendAPI",
+      "page": "https://oss.exercisedb.dev/docs",
+      "author": "AscendAPI",
+      "license": "Şəxsi və qeyri-kommersiya istifadəsi"
+    }
   ]
 }
